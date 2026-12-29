@@ -1,0 +1,95 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Una de estas tres reglas...", "plano": 1, "pausa": 0.55 },
+    { "texto": "no la escribió un humano.", "plano": 2, "pausa": 1 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Tu primer turno en la farmacia.", "plano": 3, "pausa": 0.65 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Uno.", "plano": 4, "pausa": 0.6, "subtitulo": false },
+    { "texto": "Después de las doce,", "pausa": 0.5, "subtitulo": false },
+    { "texto": "no abras la puerta.", "plano": 5, "pausa": 0.75 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Dos.", "plano": 6, "pausa": 0.6, "subtitulo": false },
+    { "texto": "Si golpean el vidrio,", "pausa": 0.6, "subtitulo": false },
+    { "texto": "no respondas. <short pause>", "plano": 7, "pausa": 0.78 },
+    { "texto": "Aunque supliquen.", "plano": 8, "pausa": 0.95 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Una mujer golpea el vidrio.", "plano": 9, "pausa": 0.7 },
+    { "texto": "Te suplica que abras. <short pause>", "plano": 10, "pausa": 0.6 },
+    { "texto": "Te señala.", "plano": 11, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Tres.", "plano": 12, "pausa": 0.6, "subtitulo": false },
+    { "texto": "A las tres,", "pausa": 0.55, "subtitulo": false },
+    { "texto": "apaga la luz", "plano": 13, "pausa": 0.6 },
+    { "texto": "y enciérrate en el depósito.", "plano": 14, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Obedeces.", "plano": 15, "pausa": 0.45 }
+   ]
+  },
+  { "silencio": 1.3, "plano": 16 },
+  {
+   "estilo": "quiet relief, exhaling",
+   "tramos": [
+    { "texto": "Por fin...", "plano": 17, "pausa": 0.55 },
+    { "texto": "a salvo.", "pausa": 1.05 }
+   ]
+  },
+  {
+   "estilo": "quiet, neutral, understated",
+   "tramos": [
+    { "texto": "Tu jefe escribe:", "plano": 18, "pausa": 0.6 },
+    { "texto": "¿Todo bien?", "plano": 19, "pausa": 0.65, "subtitulo": false },
+    { "texto": "Acuérdate de mis dos reglas.", "pausa": 0.5, "subtitulo": false }
+   ]
+  },
+  { "silencio": 1.4, "plano": 20 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Ella no quería entrar. <short pause>", "plano": 21, "pausa": 0.88 },
+    { "texto": "Quería que salieras.", "plano": 22, "pausa": 1.05 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Y detrás de ti... <short pause>", "plano": 23, "pausa": 0.9 },
+    { "texto": "alguien destapa un bolígrafo.", "plano": 24, "pausa": 0.3 }
+   ]
+  },
+  { "silencio": 2, "plano": 25, "subtitulo": [ "[clic de bolígrafo]" ] }
+ ],
+ "extras": [
+  { "id": "mujer-1", "voz": "kore", "texto": "¡Abre! ¡Ábreme, por favor! ¡Por favor!", "estilo": "desperate, crying, shouting through glass" },
+  { "id": "mujer-2", "voz": "kore", "texto": "¡No, no! ¡Detrás de ti! ¡Sal de ahí!", "estilo": "terrified, screaming a warning" },
+  { "id": "mujer-3", "voz": "kore", "texto": "¡Sal!", "estilo": "screaming at the top of her lungs" }
+ ]
+}

@@ -8,3 +8,8 @@
 
 # Vídeos finales: se guardan fuera de Git (Drive/Dropbox)
 **/animatica/*.mp4
+
+# Producción del estudio: renders, cachés, registros y tomas de voz (se regeneran o pesan demasiado)
+episodios/*/produccion/
+episodios/*/voz/
+entregas/**/*.mp4

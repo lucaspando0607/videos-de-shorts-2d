@@ -1,5 +1,7 @@
 # Briefing de producción: Farmacia de turno
 
+> **Estado: completado** (animática con voz, sonido y subtítulos, revisada el 29-12-2026).
+
 Para dirección de arte, animación, voz y sonido. Leer junto con el [guion](guion.md). La paleta y las normas generales están en la [guía de estilo](../../estilo/guia-de-estilo.md), ambiente **Neón**. Plano 10 de referencia (la mujer tras el vidrio): [escena-neon.png](../../estilo/laminas/escena-neon.png).
 
 ## 1. Especificaciones
