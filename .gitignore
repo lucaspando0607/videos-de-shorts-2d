@@ -1,0 +1,7 @@
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Imágenes intermedias de las animáticas
+**/animatica/cache/
