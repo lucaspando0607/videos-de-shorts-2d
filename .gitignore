@@ -5,3 +5,6 @@
 
 # Imágenes intermedias de las animáticas
 **/animatica/cache/
+
+# Vídeos finales: se guardan fuera de Git (Drive/Dropbox)
+**/animatica/*.mp4
