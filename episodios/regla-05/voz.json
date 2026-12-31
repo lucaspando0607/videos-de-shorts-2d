@@ -1,0 +1,54 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Tu reflejo acaba de parpadear tarde.", "plano": 1, "pausa": 0.8 },
+    { "texto": "Levantas una mano.", "plano": 2, "pausa": 0.8 },
+    { "texto": "Lo hace de nuevo.", "plano": 3, "pausa": 0.8 },
+    { "texto": "Cada vez tarda menos.", "plano": 4, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Hasta que ocurre algo imposible.", "plano": 5, "pausa": 1 },
+    { "texto": "Esta vez, él se mueve primero.", "plano": 6, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Intentas bajar la mano.", "plano": 7, "pausa": 0.8 },
+    { "texto": "No puedes. <short pause>", "plano": 8, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 3, "plano": 9 },
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Intentas cerrar los ojos.", "plano": 10, "pausa": 0.8 },
+    { "texto": "Pero él no quiere.", "plano": 11, "pausa": 1 },
+    { "texto": "Entonces retrocede.", "plano": 12, "pausa": 0.9 },
+    { "texto": "Y tú no puedes seguirlo. <short pause>", "plano": 13, "pausa": 1.1 }
+   ]
+  },
+  { "silencio": 3, "plano": 14 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "No estaba aprendiendo a copiarte. <short pause>", "plano": 15, "pausa": 1 },
+    { "texto": "Estaba enseñándote a ser su reflejo.", "plano": 16, "pausa": 1.1 }
+   ]
+  },
+  { "silencio": 3, "plano": 17 },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Ahora eres tú quien parpadea tarde.", "plano": 18, "pausa": 0.5 }
+   ]
+  }
+ ],
+ "extras": []
+}

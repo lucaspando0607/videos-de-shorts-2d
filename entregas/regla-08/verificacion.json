@@ -1,0 +1,43 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 45.58,
+    "lufs": -14.2,
+    "pico": -1.4,
+    "MB": 17.6
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 45.583333333333336,
+    "planos": 18,
+    "planoMedio": 2.53,
+    "cuadros": 1094,
+    "cuadrosEsperados": 1094,
+    "lufs": -14.2,
+    "pico": -1.5,
+    "destellosPorSegundo": 0.5,
+    "destellosEn": 27.4,
+    "saltoBucle": 0.0103,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 5,
+    "revisarDeOido": [
+      "¿Por qué me dejaste allí?"
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 1, 6, 14",
+      "Voz poco clara (menos de 6 dB sobre el fondo) en 0.0 s",
+      "Escuchar estas frases, la transcripción no coincide del todo: «¿Por qué me dejaste allí?»"
+    ]
+  }
+}

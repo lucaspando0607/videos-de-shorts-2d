@@ -1,0 +1,43 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 47.38,
+    "lufs": -14.1,
+    "pico": -1.4,
+    "MB": 31.1
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 47.375,
+    "planos": 18,
+    "planoMedio": 2.63,
+    "cuadros": 1137,
+    "cuadrosEsperados": 1137,
+    "lufs": -14.1,
+    "pico": -1.5,
+    "destellosPorSegundo": 1,
+    "destellosEn": 7.9,
+    "saltoBucle": 0.0028,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 2,
+    "revisarDeOido": [
+      "Los golpes se detienen."
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 12",
+      "Voz poco clara (menos de 6 dB sobre el fondo) en 0.0 s",
+      "Escuchar estas frases, la transcripción no coincide del todo: «Los golpes se detienen.»"
+    ]
+  }
+}

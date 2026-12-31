@@ -1,0 +1,756 @@
+{
+ "huella": "2988427f11ddbb49",
+ "fin": 53.583333333333336,
+ "pausas": 1,
+ "toma": "voz/toma-5b2654e25efb2683.wav",
+ "diferencias": 1,
+ "revisarDeOido": [
+  "Intentas cerrar la puerta."
+ ],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 3
+  },
+  {
+   "n": 2,
+   "desde": 3,
+   "hasta": 6.75
+  },
+  {
+   "n": 3,
+   "desde": 6.75,
+   "hasta": 10.083333333333334
+  },
+  {
+   "n": 4,
+   "desde": 10.083333333333334,
+   "hasta": 13.416666666666666
+  },
+  {
+   "n": 5,
+   "desde": 13.416666666666666,
+   "hasta": 16.125
+  },
+  {
+   "n": 6,
+   "desde": 16.125,
+   "hasta": 19.708333333333332
+  },
+  {
+   "n": 7,
+   "desde": 19.708333333333332,
+   "hasta": 22.5
+  },
+  {
+   "n": 8,
+   "desde": 22.5,
+   "hasta": 25.083333333333332
+  },
+  {
+   "n": 9,
+   "desde": 25.083333333333332,
+   "hasta": 28.583333333333332
+  },
+  {
+   "n": 10,
+   "desde": 28.583333333333332,
+   "hasta": 31.333333333333332
+  },
+  {
+   "n": 11,
+   "desde": 31.333333333333332,
+   "hasta": 33.625
+  },
+  {
+   "n": 12,
+   "desde": 33.625,
+   "hasta": 36
+  },
+  {
+   "n": 13,
+   "desde": 36,
+   "hasta": 38.791666666666664
+  },
+  {
+   "n": 14,
+   "desde": 38.791666666666664,
+   "hasta": 41.958333333333336
+  },
+  {
+   "n": 15,
+   "desde": 41.958333333333336,
+   "hasta": 45.5
+  },
+  {
+   "n": 16,
+   "desde": 45.5,
+   "hasta": 48.166666666666664
+  },
+  {
+   "n": 17,
+   "desde": 48.166666666666664,
+   "hasta": 52.041666666666664
+  },
+  {
+   "n": 18,
+   "desde": 52.041666666666664,
+   "hasta": 53.583333333333336
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La cámara siete muestra tu muerte.",
+   "desde": 0,
+   "hasta": 2.53
+  },
+  {
+   "texto": "Pero todavía te quedan cinco segundos.",
+   "desde": 3.13,
+   "hasta": 5.89
+  },
+  {
+   "texto": "Un minuto antes, todo parecía normal.",
+   "desde": 6.89,
+   "hasta": 9.62
+  },
+  {
+   "texto": "El encargado te dejó tres reglas.",
+   "desde": 10.22,
+   "hasta": 12.85
+  },
+  {
+   "texto": "Uno.",
+   "desde": 13.55,
+   "hasta": 13.81
+  },
+  {
+   "texto": "No mires la cámara siete.",
+   "desde": 14.31,
+   "hasta": 15.56
+  },
+  {
+   "texto": "Dos.",
+   "desde": 16.26,
+   "hasta": 16.6
+  },
+  {
+   "texto": "No abandones tu puesto hasta el relevo.",
+   "desde": 17.1,
+   "hasta": 19.14
+  },
+  {
+   "texto": "Tres.",
+   "desde": 19.84,
+   "hasta": 20.17
+  },
+  {
+   "texto": "Si las cámaras pierden señal,",
+   "desde": 20.67,
+   "hasta": 22.34
+  },
+  {
+   "texto": "desbloquea la puerta de servicio.",
+   "desde": 22.67,
+   "hasta": 24.43
+  },
+  {
+   "texto": "Entonces empiezan a apagarse.",
+   "desde": 25.23,
+   "hasta": 28.04
+  },
+  {
+   "texto": "Todos, menos uno.",
+   "desde": 28.74,
+   "hasta": 30.67
+  },
+  {
+   "texto": "Obedeces la tercera regla.",
+   "desde": 31.47,
+   "hasta": 33.28
+  },
+  {
+   "texto": "Y cometes el error de mirar la siete.",
+   "desde": 35.98,
+   "hasta": 38.03
+  },
+  {
+   "texto": "Eres tú.",
+   "desde": 38.93,
+   "hasta": 39.37
+  },
+  {
+   "texto": "Dentro de cinco segundos.",
+   "desde": 39.97,
+   "hasta": 41.31
+  },
+  {
+   "texto": "Intentas cerrar la puerta.",
+   "desde": 42.11,
+   "hasta": 43.8
+  },
+  {
+   "texto": "Demasiado tarde.",
+   "desde": 44.3,
+   "hasta": 45.07
+  },
+  {
+   "texto": "La tercera regla no era una salida de emergencia.",
+   "desde": 48.17,
+   "hasta": 51.28
+  },
+  {
+   "texto": "Era una invitación.",
+   "desde": 52.18,
+   "hasta": 53.09
+  }
+ ],
+ "palabras": [
+  {
+   "w": "la",
+   "t": 0
+  },
+  {
+   "w": "camara",
+   "t": 0.24
+  },
+  {
+   "w": "siete",
+   "t": 0.64
+  },
+  {
+   "w": "muestra",
+   "t": 1.12
+  },
+  {
+   "w": "tu",
+   "t": 1.68
+  },
+  {
+   "w": "muerte",
+   "t": 2
+  },
+  {
+   "w": "pero",
+   "t": 3.13
+  },
+  {
+   "w": "todavia",
+   "t": 3.34
+  },
+  {
+   "w": "te",
+   "t": 3.98
+  },
+  {
+   "w": "quedan",
+   "t": 4.22
+  },
+  {
+   "w": "cinco",
+   "t": 4.78
+  },
+  {
+   "w": "segundos",
+   "t": 5.26
+  },
+  {
+   "w": "un",
+   "t": 7.03
+  },
+  {
+   "w": "minuto",
+   "t": 7.35
+  },
+  {
+   "w": "antes",
+   "t": 7.83
+  },
+  {
+   "w": "todo",
+   "t": 8.47
+  },
+  {
+   "w": "parecia",
+   "t": 8.79
+  },
+  {
+   "w": "normal",
+   "t": 9.35
+  },
+  {
+   "w": "el",
+   "t": 10.22
+  },
+  {
+   "w": "encargado",
+   "t": 10.52
+  },
+  {
+   "w": "te",
+   "t": 11.16
+  },
+  {
+   "w": "dejo",
+   "t": 11.32
+  },
+  {
+   "w": "tres",
+   "t": 11.88
+  },
+  {
+   "w": "reglas",
+   "t": 12.36
+  },
+  {
+   "w": "uno",
+   "t": 13.55
+  },
+  {
+   "w": "no",
+   "t": 14.31
+  },
+  {
+   "w": "mires",
+   "t": 14.32
+  },
+  {
+   "w": "la",
+   "t": 14.8
+  },
+  {
+   "w": "camara",
+   "t": 14.96
+  },
+  {
+   "w": "siete",
+   "t": 15.36
+  },
+  {
+   "w": "dos",
+   "t": 16.26
+  },
+  {
+   "w": "no",
+   "t": 17.1
+  },
+  {
+   "w": "abandones",
+   "t": 17.42
+  },
+  {
+   "w": "tu",
+   "t": 18.06
+  },
+  {
+   "w": "puesto",
+   "t": 18.22
+  },
+  {
+   "w": "hasta",
+   "t": 18.46
+  },
+  {
+   "w": "el",
+   "t": 18.7
+  },
+  {
+   "w": "relevo",
+   "t": 18.78
+  },
+  {
+   "w": "tres",
+   "t": 19.84
+  },
+  {
+   "w": "si",
+   "t": 20.71
+  },
+  {
+   "w": "las",
+   "t": 20.95
+  },
+  {
+   "w": "camaras",
+   "t": 21.11
+  },
+  {
+   "w": "pierden",
+   "t": 21.51
+  },
+  {
+   "w": "senal",
+   "t": 21.99
+  },
+  {
+   "w": "desbloquea",
+   "t": 22.67
+  },
+  {
+   "w": "la",
+   "t": 23.51
+  },
+  {
+   "w": "puerta",
+   "t": 23.59
+  },
+  {
+   "w": "de",
+   "t": 23.91
+  },
+  {
+   "w": "servicio",
+   "t": 23.99
+  },
+  {
+   "w": "entonces",
+   "t": 25.23
+  },
+  {
+   "w": "empiezan",
+   "t": 26.6
+  },
+  {
+   "w": "a",
+   "t": 27.24
+  },
+  {
+   "w": "apagarse",
+   "t": 27.4
+  },
+  {
+   "w": "todos",
+   "t": 28.74
+  },
+  {
+   "w": "menos",
+   "t": 29.96
+  },
+  {
+   "w": "uno",
+   "t": 30.52
+  },
+  {
+   "w": "obedeces",
+   "t": 31.64
+  },
+  {
+   "w": "la",
+   "t": 32.52
+  },
+  {
+   "w": "tercera",
+   "t": 32.68
+  },
+  {
+   "w": "regla",
+   "t": 33.08
+  },
+  {
+   "w": "y",
+   "t": 35.98
+  },
+  {
+   "w": "cometes",
+   "t": 35.98
+  },
+  {
+   "w": "el",
+   "t": 36.54
+  },
+  {
+   "w": "error",
+   "t": 36.7
+  },
+  {
+   "w": "de",
+   "t": 36.94
+  },
+  {
+   "w": "mirar",
+   "t": 37.1
+  },
+  {
+   "w": "la",
+   "t": 37.5
+  },
+  {
+   "w": "siete",
+   "t": 37.74
+  },
+  {
+   "w": "eres",
+   "t": 38.93
+  },
+  {
+   "w": "tu",
+   "t": 39.29
+  },
+  {
+   "w": "dentro",
+   "t": 39.97
+  },
+  {
+   "w": "de",
+   "t": 40.25
+  },
+  {
+   "w": "cinco",
+   "t": 40.41
+  },
+  {
+   "w": "segundos",
+   "t": 40.81
+  },
+  {
+   "w": "intentas",
+   "t": 42.33
+  },
+  {
+   "w": "cerrar",
+   "t": 43.05
+  },
+  {
+   "w": "la",
+   "t": 43.45
+  },
+  {
+   "w": "puerta",
+   "t": 43.61
+  },
+  {
+   "w": "demasiado",
+   "t": 44.3
+  },
+  {
+   "w": "tarde",
+   "t": 44.82
+  },
+  {
+   "w": "la",
+   "t": 48.29
+  },
+  {
+   "w": "tercera",
+   "t": 48.61
+  },
+  {
+   "w": "regla",
+   "t": 49.09
+  },
+  {
+   "w": "no",
+   "t": 49.49
+  },
+  {
+   "w": "era",
+   "t": 49.73
+  },
+  {
+   "w": "una",
+   "t": 49.97
+  },
+  {
+   "w": "salida",
+   "t": 50.21
+  },
+  {
+   "w": "de",
+   "t": 50.53
+  },
+  {
+   "w": "emergencia",
+   "t": 50.69
+  },
+  {
+   "w": "era",
+   "t": 52.18
+  },
+  {
+   "w": "una",
+   "t": 52.26
+  },
+  {
+   "w": "invitacion",
+   "t": 52.42
+  }
+ ],
+ "subs": [
+  [
+   0,
+   2.83,
+   [
+    "La cámara siete",
+    "muestra tu muerte."
+   ]
+  ],
+  [
+   3.07,
+   5.26,
+   [
+    "Pero todavía",
+    "te quedan cinco"
+   ]
+  ],
+  [
+   5.26,
+   6.19,
+   [
+    "segundos."
+   ]
+  ],
+  [
+   6.83,
+   9.35,
+   [
+    "Un minuto antes,",
+    "todo parecía"
+   ]
+  ],
+  [
+   9.35,
+   9.92,
+   [
+    "normal."
+   ]
+  ],
+  [
+   10.16,
+   13.15,
+   [
+    "El encargado te",
+    "dejó tres reglas."
+   ]
+  ],
+  [
+   14.25,
+   15.86,
+   [
+    "No mires la",
+    "cámara siete."
+   ]
+  ],
+  [
+   17.04,
+   18.78,
+   [
+    "No abandones tu",
+    "puesto hasta el"
+   ]
+  ],
+  [
+   18.78,
+   19.44,
+   [
+    "relevo."
+   ]
+  ],
+  [
+   20.61,
+   22.61,
+   [
+    "Si las cámaras",
+    "pierden señal,"
+   ]
+  ],
+  [
+   22.61,
+   24.73,
+   [
+    "desbloquea la",
+    "puerta de servicio."
+   ]
+  ],
+  [
+   25.17,
+   28.34,
+   [
+    "Entonces empiezan",
+    "a apagarse."
+   ]
+  ],
+  [
+   28.68,
+   30.97,
+   [
+    "Todos, menos uno."
+   ]
+  ],
+  [
+   31.41,
+   33.58,
+   [
+    "Obedeces la",
+    "tercera regla."
+   ]
+  ],
+  [
+   35.92,
+   37.74,
+   [
+    "Y cometes el",
+    "error de mirar la"
+   ]
+  ],
+  [
+   37.74,
+   38.33,
+   [
+    "siete."
+   ]
+  ],
+  [
+   38.87,
+   39.67,
+   [
+    "Eres tú."
+   ]
+  ],
+  [
+   39.91,
+   41.61,
+   [
+    "Dentro de",
+    "cinco segundos."
+   ]
+  ],
+  [
+   42.05,
+   44.1,
+   [
+    "Intentas cerrar",
+    "la puerta."
+   ]
+  ],
+  [
+   44.24,
+   45.37,
+   [
+    "Demasiado tarde."
+   ]
+  ],
+  [
+   48.11,
+   50.53,
+   [
+    "La tercera regla",
+    "no era una salida"
+   ]
+  ],
+  [
+   50.53,
+   51.58,
+   [
+    "de emergencia."
+   ]
+  ],
+  [
+   52.12,
+   53.39,
+   [
+    "Era una invitación."
+   ]
+  ]
+ ]
+}

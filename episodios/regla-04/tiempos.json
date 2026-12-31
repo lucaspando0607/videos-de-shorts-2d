@@ -1,0 +1,660 @@
+{
+ "huella": "f6e0262c651736df",
+ "fin": 47.375,
+ "pausas": 1,
+ "toma": "voz/toma-89d5d776d5216658.wav",
+ "diferencias": 1,
+ "revisarDeOido": [
+  "Los golpes se detienen."
+ ],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 2.75
+  },
+  {
+   "n": 2,
+   "desde": 2.75,
+   "hasta": 5.833333333333333
+  },
+  {
+   "n": 3,
+   "desde": 5.833333333333333,
+   "hasta": 7.708333333333333
+  },
+  {
+   "n": 4,
+   "desde": 7.708333333333333,
+   "hasta": 10.625
+  },
+  {
+   "n": 5,
+   "desde": 10.625,
+   "hasta": 13.75
+  },
+  {
+   "n": 6,
+   "desde": 13.75,
+   "hasta": 16.375
+  },
+  {
+   "n": 7,
+   "desde": 16.375,
+   "hasta": 19.291666666666668
+  },
+  {
+   "n": 8,
+   "desde": 19.291666666666668,
+   "hasta": 21.5
+  },
+  {
+   "n": 9,
+   "desde": 21.5,
+   "hasta": 24.125
+  },
+  {
+   "n": 10,
+   "desde": 24.125,
+   "hasta": 27
+  },
+  {
+   "n": 11,
+   "desde": 27,
+   "hasta": 30.333333333333332
+  },
+  {
+   "n": 12,
+   "desde": 30.333333333333332,
+   "hasta": 34.083333333333336
+  },
+  {
+   "n": 13,
+   "desde": 34.083333333333336,
+   "hasta": 36.166666666666664
+  },
+  {
+   "n": 14,
+   "desde": 36.166666666666664,
+   "hasta": 38.791666666666664
+  },
+  {
+   "n": 15,
+   "desde": 38.791666666666664,
+   "hasta": 40.75
+  },
+  {
+   "n": 16,
+   "desde": 40.75,
+   "hasta": 42.291666666666664
+  },
+  {
+   "n": 17,
+   "desde": 42.291666666666664,
+   "hasta": 45.291666666666664
+  },
+  {
+   "n": 18,
+   "desde": 45.291666666666664,
+   "hasta": 47.375
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Tres golpes.",
+   "desde": 0,
+   "hasta": 0.76
+  },
+  {
+   "texto": "Nadie más vive aquí.",
+   "desde": 1.26,
+   "hasta": 2.4
+  },
+  {
+   "texto": "Cada noche abres.",
+   "desde": 2.9,
+   "hasta": 4.36
+  },
+  {
+   "texto": "Nunca hay nadie.",
+   "desde": 4.76,
+   "hasta": 5.39
+  },
+  {
+   "texto": "Así que instalas una cámara.",
+   "desde": 5.99,
+   "hasta": 7.25
+  },
+  {
+   "texto": "El anterior inquilino dejó tres reglas.",
+   "desde": 7.85,
+   "hasta": 10.18
+  },
+  {
+   "texto": "No abras.",
+   "desde": 10.78,
+   "hasta": 11.76
+  },
+  {
+   "texto": "No respondas.",
+   "desde": 12.26,
+   "hasta": 13.21
+  },
+  {
+   "texto": "Entonces, vuelven a golpear.",
+   "desde": 13.91,
+   "hasta": 15.92
+  },
+  {
+   "texto": "Pero esta vez ves quién es.",
+   "desde": 16.52,
+   "hasta": 18.64
+  },
+  {
+   "texto": "Está dentro de tu cuarto.",
+   "desde": 19.44,
+   "hasta": 20.64
+  },
+  {
+   "texto": "Entonces recuerdas la última regla.",
+   "desde": 24.14,
+   "hasta": 26.53
+  },
+  {
+   "texto": "Si te mira... tapa la lente.",
+   "desde": 27.13,
+   "hasta": 29.68
+  },
+  {
+   "texto": "La tapas.",
+   "desde": 30.48,
+   "hasta": 33.74
+  },
+  {
+   "texto": "Los golpes se detienen.",
+   "desde": 34.24,
+   "hasta": 35.3
+  },
+  {
+   "texto": "Ahora golpean tu cabecera.",
+   "desde": 38.8,
+   "hasta": 40.4
+  },
+  {
+   "texto": "Destapas la cámara.",
+   "desde": 40.9,
+   "hasta": 41.76
+  },
+  {
+   "texto": "No te estaba grabando.",
+   "desde": 42.46,
+   "hasta": 43.42
+  },
+  {
+   "texto": "Lo estaba vigilando.",
+   "desde": 43.82,
+   "hasta": 44.93
+  },
+  {
+   "texto": "Y tú acabas de dejarlo acercarse.",
+   "desde": 45.43,
+   "hasta": 46.98
+  }
+ ],
+ "palabras": [
+  {
+   "w": "tres",
+   "t": 0
+  },
+  {
+   "w": "golpes",
+   "t": 0.32
+  },
+  {
+   "w": "nadie",
+   "t": 1.26
+  },
+  {
+   "w": "mas",
+   "t": 1.54
+  },
+  {
+   "w": "vive",
+   "t": 1.78
+  },
+  {
+   "w": "aqui",
+   "t": 2.34
+  },
+  {
+   "w": "cada",
+   "t": 2.9
+  },
+  {
+   "w": "noche",
+   "t": 3.22
+  },
+  {
+   "w": "abres",
+   "t": 3.86
+  },
+  {
+   "w": "nunca",
+   "t": 4.76
+  },
+  {
+   "w": "hay",
+   "t": 4.96
+  },
+  {
+   "w": "nadie",
+   "t": 5.2
+  },
+  {
+   "w": "asi",
+   "t": 5.99
+  },
+  {
+   "w": "que",
+   "t": 6.06
+  },
+  {
+   "w": "instalas",
+   "t": 6.3
+  },
+  {
+   "w": "una",
+   "t": 6.86
+  },
+  {
+   "w": "camara",
+   "t": 7.02
+  },
+  {
+   "w": "el",
+   "t": 7.85
+  },
+  {
+   "w": "anterior",
+   "t": 7.99
+  },
+  {
+   "w": "inquilino",
+   "t": 8.39
+  },
+  {
+   "w": "dejo",
+   "t": 9.03
+  },
+  {
+   "w": "tres",
+   "t": 9.43
+  },
+  {
+   "w": "reglas",
+   "t": 9.75
+  },
+  {
+   "w": "no",
+   "t": 10.83
+  },
+  {
+   "w": "abras",
+   "t": 11.15
+  },
+  {
+   "w": "no",
+   "t": 12.26
+  },
+  {
+   "w": "respondas",
+   "t": 12.43
+  },
+  {
+   "w": "entonces",
+   "t": 13.91
+  },
+  {
+   "w": "vuelven",
+   "t": 14.85
+  },
+  {
+   "w": "a",
+   "t": 15.49
+  },
+  {
+   "w": "golpear",
+   "t": 15.57
+  },
+  {
+   "w": "pero",
+   "t": 16.52
+  },
+  {
+   "w": "esta",
+   "t": 16.6
+  },
+  {
+   "w": "vez",
+   "t": 17.08
+  },
+  {
+   "w": "ves",
+   "t": 17.64
+  },
+  {
+   "w": "quien",
+   "t": 18.2
+  },
+  {
+   "w": "es",
+   "t": 18.6
+  },
+  {
+   "w": "esta",
+   "t": 19.44
+  },
+  {
+   "w": "dentro",
+   "t": 19.72
+  },
+  {
+   "w": "de",
+   "t": 20.04
+  },
+  {
+   "w": "tu",
+   "t": 20.2
+  },
+  {
+   "w": "cuarto",
+   "t": 20.36
+  },
+  {
+   "w": "entonces",
+   "t": 24.14
+  },
+  {
+   "w": "recuerdas",
+   "t": 24.97
+  },
+  {
+   "w": "la",
+   "t": 25.77
+  },
+  {
+   "w": "ultima",
+   "t": 25.93
+  },
+  {
+   "w": "regla",
+   "t": 26.33
+  },
+  {
+   "w": "si",
+   "t": 27.13
+  },
+  {
+   "w": "te",
+   "t": 27.32
+  },
+  {
+   "w": "mira",
+   "t": 27.48
+  },
+  {
+   "w": "tapa",
+   "t": 28.68
+  },
+  {
+   "w": "la",
+   "t": 29.32
+  },
+  {
+   "w": "lente",
+   "t": 29.48
+  },
+  {
+   "w": "la",
+   "t": 30.48
+  },
+  {
+   "w": "tapas",
+   "t": 30.69
+  },
+  {
+   "w": "los",
+   "t": 34.24
+  },
+  {
+   "w": "golpes",
+   "t": 34.36
+  },
+  {
+   "w": "se",
+   "t": 34.76
+  },
+  {
+   "w": "detienen",
+   "t": 34.92
+  },
+  {
+   "w": "ahora",
+   "t": 38.8
+  },
+  {
+   "w": "golpean",
+   "t": 39.12
+  },
+  {
+   "w": "tu",
+   "t": 39.84
+  },
+  {
+   "w": "cabecera",
+   "t": 39.92
+  },
+  {
+   "w": "destapas",
+   "t": 40.9
+  },
+  {
+   "w": "la",
+   "t": 41.45
+  },
+  {
+   "w": "camara",
+   "t": 41.53
+  },
+  {
+   "w": "no",
+   "t": 42.46
+  },
+  {
+   "w": "te",
+   "t": 42.47
+  },
+  {
+   "w": "estaba",
+   "t": 42.71
+  },
+  {
+   "w": "grabando",
+   "t": 43.03
+  },
+  {
+   "w": "lo",
+   "t": 43.82
+  },
+  {
+   "w": "estaba",
+   "t": 44.05
+  },
+  {
+   "w": "vigilando",
+   "t": 44.37
+  },
+  {
+   "w": "y",
+   "t": 45.43
+  },
+  {
+   "w": "tu",
+   "t": 45.43
+  },
+  {
+   "w": "acabas",
+   "t": 45.61
+  },
+  {
+   "w": "de",
+   "t": 46.01
+  },
+  {
+   "w": "dejarlo",
+   "t": 46.09
+  },
+  {
+   "w": "acercarse",
+   "t": 46.41
+  }
+ ],
+ "subs": [
+  [
+   0,
+   1.06,
+   [
+    "Tres golpes."
+   ]
+  ],
+  [
+   1.2,
+   2.7,
+   [
+    "Nadie más vive aquí."
+   ]
+  ],
+  [
+   2.84,
+   4.66,
+   [
+    "Cada noche abres."
+   ]
+  ],
+  [
+   4.7,
+   5.69,
+   [
+    "Nunca hay nadie."
+   ]
+  ],
+  [
+   5.93,
+   7.55,
+   [
+    "Así que instalas",
+    "una cámara."
+   ]
+  ],
+  [
+   7.79,
+   9.75,
+   [
+    "El anterior",
+    "inquilino dejó tres"
+   ]
+  ],
+  [
+   9.75,
+   10.48,
+   [
+    "reglas."
+   ]
+  ],
+  [
+   13.85,
+   16.22,
+   [
+    "Entonces, vuelven",
+    "a golpear."
+   ]
+  ],
+  [
+   16.46,
+   18.94,
+   [
+    "Pero esta vez",
+    "ves quién es."
+   ]
+  ],
+  [
+   19.38,
+   20.94,
+   [
+    "Está dentro",
+    "de tu cuarto."
+   ]
+  ],
+  [
+   24.08,
+   26.83,
+   [
+    "Entonces recuerdas",
+    "la última regla."
+   ]
+  ],
+  [
+   30.42,
+   34.04,
+   [
+    "La tapas."
+   ]
+  ],
+  [
+   34.18,
+   35.6,
+   [
+    "Los golpes",
+    "se detienen."
+   ]
+  ],
+  [
+   38.74,
+   40.7,
+   [
+    "Ahora golpean",
+    "tu cabecera."
+   ]
+  ],
+  [
+   40.84,
+   42.06,
+   [
+    "Destapas la cámara."
+   ]
+  ],
+  [
+   42.4,
+   43.72,
+   [
+    "No te estaba",
+    "grabando."
+   ]
+  ],
+  [
+   43.76,
+   45.23,
+   [
+    "Lo estaba vigilando."
+   ]
+  ],
+  [
+   45.37,
+   47.28,
+   [
+    "Y tú acabas de",
+    "dejarlo acercarse."
+   ]
+  ]
+ ]
+}

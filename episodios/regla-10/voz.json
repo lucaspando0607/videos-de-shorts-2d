@@ -1,0 +1,76 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Esta mañana mi madre tenía otra cara.", "plano": 1, "pausa": 0.65 },
+    { "texto": "Pero sabía cosas que solo ella podía saber.", "plano": 2, "pausa": 0.4 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Mi padre también tenía otro rostro.", "plano": 3, "pausa": 0.6 },
+    { "texto": "Los dos actuaban como si nada hubiera pasado.", "plano": 4, "pausa": 0.3 }
+   ]
+  },
+  { "silencio": 2.4, "plano": 5 },
+  { "silencio": 2, "plano": 6, "subtitulo": [ "¿Otra vez tuviste", "pesadillas, cariño?" ] },
+  { "silencio": 2, "plano": 7, "subtitulo": [ "Ven, mírame." ] },
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Observa sus ojos. <short pause>", "plano": 8, "pausa": 1.1 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 9, "subtitulo": false },
+  { "silencio": 2.5, "plano": 10, "subtitulo": false },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Busqué nuestra fotografía familiar.", "plano": 11, "pausa": 0.3 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Sus rostros eran los que recordaba.", "plano": 12, "pausa": 0.1 },
+    { "texto": "Pero faltaba alguien. <short pause>", "pausa": 0.7 },
+    { "texto": "Yo.", "plano": 13, "pausa": 1.7 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Corrí a mi habitación.", "plano": 14, "pausa": 0.85 },
+    { "texto": "Bajo la cama encontré una cámara que jamás había visto.", "plano": 15, "pausa": 0.3 }
+   ]
+  },
+  { "silencio": 2, "plano": 16, "subtitulo": false },
+  { "silencio": 3, "plano": 17, "subtitulo": [ "si estás viendo esto,", "escapa por la ventana." ] },
+  { "silencio": 2, "plano": 18, "subtitulo": [ "No abras la puerta." ] },
+  { "silencio": 2, "plano": 19, "subtitulo": false },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Pero al mirar por la ventana,", "plano": 20 },
+    { "texto": "vi a mis verdaderos padres en el jardín.", "plano": 21, "pausa": 0.8 },
+    { "texto": "Me pedían que bajara. <short pause>", "plano": 22, "pausa": 0.95 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "La última vez que elegiste,", "plano": 23 },
+    { "texto": "alguien murió.", "plano": 24, "pausa": 1.0 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 25, "subtitulo": false },
+  { "silencio": 2.5, "plano": 26, "subtitulo": false }
+ ],
+ "extras": [
+  { "id": "madre", "voz": "kore", "texto": "¿Otra vez tuviste pesadillas, cariño? Ven, mírame.", "estilo": "warm, soft, affectionate, slightly unsettling, too calm" },
+  { "id": "madre-verdadera", "voz": "kore", "texto": "Mateo, si estás viendo esto, escapa por la ventana. No abras la puerta.", "estilo": "trembling, tearful, hurried whisper, breathing nervously" }
+ ]
+}

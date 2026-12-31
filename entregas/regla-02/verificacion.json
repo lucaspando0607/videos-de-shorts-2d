@@ -1,0 +1,39 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 54.21,
+    "lufs": -14.3,
+    "pico": -1.4,
+    "MB": 60.8
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 54.208333333333336,
+    "planos": 19,
+    "planoMedio": 2.85,
+    "cuadros": 1301,
+    "cuadrosEsperados": 1301,
+    "lufs": -14.2,
+    "pico": -1.5,
+    "destellosPorSegundo": 1,
+    "destellosEn": 23.8,
+    "saltoBucle": 0.0102,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 11,
+    "revisarDeOido": [],
+    "avisos": [
+      "Planos de más de 3,6 s: 1, 3, 4, 6, 7, 8"
+    ]
+  }
+}

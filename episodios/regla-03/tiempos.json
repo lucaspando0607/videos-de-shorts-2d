@@ -1,0 +1,757 @@
+{
+ "huella": "ac59a7163bc05574",
+ "fin": 52.25,
+ "pausas": 1,
+ "toma": "voz/toma-6df0ef5cba289799.wav",
+ "diferencias": 1,
+ "revisarDeOido": [
+  "Diez segundos después, cae la tuya."
+ ],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 1.9583333333333333
+  },
+  {
+   "n": 2,
+   "desde": 1.9583333333333333,
+   "hasta": 3.5833333333333335
+  },
+  {
+   "n": 3,
+   "desde": 3.5833333333333335,
+   "hasta": 7.083333333333333
+  },
+  {
+   "n": 4,
+   "desde": 7.083333333333333,
+   "hasta": 9.583333333333334
+  },
+  {
+   "n": 5,
+   "desde": 9.583333333333334,
+   "hasta": 13.041666666666666
+  },
+  {
+   "n": 6,
+   "desde": 13.041666666666666,
+   "hasta": 14.708333333333334
+  },
+  {
+   "n": 7,
+   "desde": 14.708333333333334,
+   "hasta": 18.291666666666668
+  },
+  {
+   "n": 8,
+   "desde": 18.291666666666668,
+   "hasta": 23.541666666666668
+  },
+  {
+   "n": 9,
+   "desde": 23.541666666666668,
+   "hasta": 27.541666666666668
+  },
+  {
+   "n": 10,
+   "desde": 27.541666666666668,
+   "hasta": 29.25
+  },
+  {
+   "n": 11,
+   "desde": 29.25,
+   "hasta": 32.75
+  },
+  {
+   "n": 12,
+   "desde": 32.75,
+   "hasta": 34
+  },
+  {
+   "n": 13,
+   "desde": 34,
+   "hasta": 35.625
+  },
+  {
+   "n": 14,
+   "desde": 35.625,
+   "hasta": 37.25
+  },
+  {
+   "n": 15,
+   "desde": 37.25,
+   "hasta": 39.041666666666664
+  },
+  {
+   "n": 16,
+   "desde": 39.041666666666664,
+   "hasta": 41.791666666666664
+  },
+  {
+   "n": 17,
+   "desde": 41.791666666666664,
+   "hasta": 43.958333333333336
+  },
+  {
+   "n": 18,
+   "desde": 43.958333333333336,
+   "hasta": 48.625
+  },
+  {
+   "n": 19,
+   "desde": 48.625,
+   "hasta": 52.25
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Acabas de verte morir.",
+   "desde": 0,
+   "hasta": 1.49
+  },
+  {
+   "texto": "Pero sigues vivo.",
+   "desde": 2.09,
+   "hasta": 2.92
+  },
+  {
+   "texto": "En este cine, la película muestra el futuro.",
+   "desde": 3.72,
+   "hasta": 6.63
+  },
+  {
+   "texto": "En pantalla cae una taza.",
+   "desde": 7.23,
+   "hasta": 9.22
+  },
+  {
+   "texto": "Diez segundos después, cae la tuya.",
+   "desde": 9.72,
+   "hasta": 12.49
+  },
+  {
+   "texto": "Hay tres reglas.",
+   "desde": 13.19,
+   "hasta": 14.24
+  },
+  {
+   "texto": "Uno.",
+   "desde": 14.84,
+   "hasta": 15.17
+  },
+  {
+   "texto": "No entres a la sala durante la función.",
+   "desde": 15.67,
+   "hasta": 17.76
+  },
+  {
+   "texto": "Dos.",
+   "desde": 18.46,
+   "hasta": 18.92
+  },
+  {
+   "texto": "Si apareces en pantalla, pausa la película.",
+   "desde": 19.42,
+   "hasta": 22.99
+  },
+  {
+   "texto": "Tres.",
+   "desde": 23.69,
+   "hasta": 24.02
+  },
+  {
+   "texto": "Al terminar, enciende las luces.",
+   "desde": 24.52,
+   "hasta": 26.78
+  },
+  {
+   "texto": "Ahora apareces tú.",
+   "desde": 27.68,
+   "hasta": 28.68
+  },
+  {
+   "texto": "Una sombra te alcanza.",
+   "desde": 29.38,
+   "hasta": 30.99
+  },
+  {
+   "texto": "Caes.",
+   "desde": 31.39,
+   "hasta": 32.1
+  },
+  {
+   "texto": "Pulsas pausa.",
+   "desde": 32.9,
+   "hasta": 33.56
+  },
+  {
+   "texto": "El reloj se detiene.",
+   "desde": 34.16,
+   "hasta": 35.06
+  },
+  {
+   "texto": "No puedes moverte.",
+   "desde": 35.76,
+   "hasta": 36.81
+  },
+  {
+   "texto": "Pero la película sigue.",
+   "desde": 37.41,
+   "hasta": 38.48
+  },
+  {
+   "texto": "La sombra gira hacia ti.",
+   "desde": 39.18,
+   "hasta": 41.13
+  },
+  {
+   "texto": "Sale de la pantalla.",
+   "desde": 41.93,
+   "hasta": 43.01
+  },
+  {
+   "texto": "No pausaste tu muerte.",
+   "desde": 44.11,
+   "hasta": 45.51
+  },
+  {
+   "texto": "Pausaste... la realidad.",
+   "desde": 46.31,
+   "hasta": 48.46
+  }
+ ],
+ "palabras": [
+  {
+   "w": "acabas",
+   "t": 0
+  },
+  {
+   "w": "de",
+   "t": 0.44
+  },
+  {
+   "w": "verte",
+   "t": 0.6
+  },
+  {
+   "w": "morir",
+   "t": 1.08
+  },
+  {
+   "w": "pero",
+   "t": 2.09
+  },
+  {
+   "w": "sigues",
+   "t": 2.12
+  },
+  {
+   "w": "vivo",
+   "t": 2.68
+  },
+  {
+   "w": "en",
+   "t": 3.72
+  },
+  {
+   "w": "este",
+   "t": 3.81
+  },
+  {
+   "w": "cine",
+   "t": 4.13
+  },
+  {
+   "w": "la",
+   "t": 4.85
+  },
+  {
+   "w": "pelicula",
+   "t": 5.09
+  },
+  {
+   "w": "muestra",
+   "t": 5.65
+  },
+  {
+   "w": "el",
+   "t": 6.21
+  },
+  {
+   "w": "futuro",
+   "t": 6.37
+  },
+  {
+   "w": "en",
+   "t": 7.23
+  },
+  {
+   "w": "pantalla",
+   "t": 7.35
+  },
+  {
+   "w": "cae",
+   "t": 8.23
+  },
+  {
+   "w": "una",
+   "t": 8.71
+  },
+  {
+   "w": "taza",
+   "t": 9.03
+  },
+  {
+   "w": "diez",
+   "t": 9.72
+  },
+  {
+   "w": "segundos",
+   "t": 10.01
+  },
+  {
+   "w": "despues",
+   "t": 10.57
+  },
+  {
+   "w": "cae",
+   "t": 11.53
+  },
+  {
+   "w": "la",
+   "t": 12.09
+  },
+  {
+   "w": "tuya",
+   "t": 12.25
+  },
+  {
+   "w": "hay",
+   "t": 13.19
+  },
+  {
+   "w": "tres",
+   "t": 13.31
+  },
+  {
+   "w": "reglas",
+   "t": 13.71
+  },
+  {
+   "w": "uno",
+   "t": 14.84
+  },
+  {
+   "w": "no",
+   "t": 15.67
+  },
+  {
+   "w": "entres",
+   "t": 15.7
+  },
+  {
+   "w": "a",
+   "t": 16.26
+  },
+  {
+   "w": "la",
+   "t": 16.34
+  },
+  {
+   "w": "sala",
+   "t": 16.5
+  },
+  {
+   "w": "durante",
+   "t": 16.82
+  },
+  {
+   "w": "la",
+   "t": 17.22
+  },
+  {
+   "w": "funcion",
+   "t": 17.46
+  },
+  {
+   "w": "dos",
+   "t": 18.46
+  },
+  {
+   "w": "si",
+   "t": 19.42
+  },
+  {
+   "w": "apareces",
+   "t": 19.63
+  },
+  {
+   "w": "en",
+   "t": 20.27
+  },
+  {
+   "w": "pantalla",
+   "t": 20.43
+  },
+  {
+   "w": "pausa",
+   "t": 21.55
+  },
+  {
+   "w": "la",
+   "t": 22.27
+  },
+  {
+   "w": "pelicula",
+   "t": 22.43
+  },
+  {
+   "w": "tres",
+   "t": 23.69
+  },
+  {
+   "w": "al",
+   "t": 24.52
+  },
+  {
+   "w": "terminar",
+   "t": 24.66
+  },
+  {
+   "w": "enciende",
+   "t": 25.54
+  },
+  {
+   "w": "las",
+   "t": 26.26
+  },
+  {
+   "w": "luces",
+   "t": 26.42
+  },
+  {
+   "w": "ahora",
+   "t": 27.68
+  },
+  {
+   "w": "apareces",
+   "t": 27.98
+  },
+  {
+   "w": "tu",
+   "t": 28.62
+  },
+  {
+   "w": "una",
+   "t": 29.38
+  },
+  {
+   "w": "sombra",
+   "t": 29.67
+  },
+  {
+   "w": "te",
+   "t": 30.23
+  },
+  {
+   "w": "alcanza",
+   "t": 30.47
+  },
+  {
+   "w": "caes",
+   "t": 31.39
+  },
+  {
+   "w": "pulsas",
+   "t": 32.9
+  },
+  {
+   "w": "pausa",
+   "t": 33.29
+  },
+  {
+   "w": "el",
+   "t": 34.16
+  },
+  {
+   "w": "reloj",
+   "t": 34.16
+  },
+  {
+   "w": "se",
+   "t": 34.56
+  },
+  {
+   "w": "detiene",
+   "t": 34.72
+  },
+  {
+   "w": "no",
+   "t": 35.76
+  },
+  {
+   "w": "puedes",
+   "t": 35.79
+  },
+  {
+   "w": "moverte",
+   "t": 36.27
+  },
+  {
+   "w": "pero",
+   "t": 37.41
+  },
+  {
+   "w": "la",
+   "t": 37.5
+  },
+  {
+   "w": "pelicula",
+   "t": 37.66
+  },
+  {
+   "w": "sigue",
+   "t": 38.22
+  },
+  {
+   "w": "la",
+   "t": 39.18
+  },
+  {
+   "w": "sombra",
+   "t": 39.31
+  },
+  {
+   "w": "gira",
+   "t": 40.19
+  },
+  {
+   "w": "hacia",
+   "t": 40.75
+  },
+  {
+   "w": "ti",
+   "t": 41.07
+  },
+  {
+   "w": "sale",
+   "t": 41.93
+  },
+  {
+   "w": "de",
+   "t": 42.34
+  },
+  {
+   "w": "la",
+   "t": 42.5
+  },
+  {
+   "w": "pantalla",
+   "t": 42.66
+  },
+  {
+   "w": "no",
+   "t": 44.11
+  },
+  {
+   "w": "pausaste",
+   "t": 44.27
+  },
+  {
+   "w": "tu",
+   "t": 45.07
+  },
+  {
+   "w": "muerte",
+   "t": 45.23
+  },
+  {
+   "w": "pausaste",
+   "t": 46.31
+  },
+  {
+   "w": "la",
+   "t": 47.55
+  },
+  {
+   "w": "realidad",
+   "t": 47.79
+  }
+ ],
+ "subs": [
+  [
+   0,
+   1.79,
+   [
+    "Acabas de",
+    "verte morir."
+   ]
+  ],
+  [
+   2.03,
+   3.22,
+   [
+    "Pero sigues vivo."
+   ]
+  ],
+  [
+   3.66,
+   6.37,
+   [
+    "En este cine, la",
+    "película muestra el"
+   ]
+  ],
+  [
+   6.37,
+   6.93,
+   [
+    "futuro."
+   ]
+  ],
+  [
+   7.17,
+   9.52,
+   [
+    "En pantalla",
+    "cae una taza."
+   ]
+  ],
+  [
+   9.66,
+   12.79,
+   [
+    "Diez segundos",
+    "después, cae la tuya."
+   ]
+  ],
+  [
+   13.13,
+   14.54,
+   [
+    "Hay tres reglas."
+   ]
+  ],
+  [
+   15.61,
+   17.46,
+   [
+    "No entres a la",
+    "sala durante la"
+   ]
+  ],
+  [
+   17.46,
+   18.06,
+   [
+    "función."
+   ]
+  ],
+  [
+   19.36,
+   22.43,
+   [
+    "Si apareces en",
+    "pantalla, pausa la"
+   ]
+  ],
+  [
+   22.43,
+   23.29,
+   [
+    "película."
+   ]
+  ],
+  [
+   24.46,
+   27.08,
+   [
+    "Al terminar,",
+    "enciende las luces."
+   ]
+  ],
+  [
+   27.62,
+   28.98,
+   [
+    "Ahora apareces tú."
+   ]
+  ],
+  [
+   29.32,
+   31.29,
+   [
+    "Una sombra",
+    "te alcanza."
+   ]
+  ],
+  [
+   31.33,
+   32.4,
+   [
+    "Caes."
+   ]
+  ],
+  [
+   32.84,
+   33.86,
+   [
+    "Pulsas pausa."
+   ]
+  ],
+  [
+   34.1,
+   35.36,
+   [
+    "El reloj se detiene."
+   ]
+  ],
+  [
+   35.7,
+   37.11,
+   [
+    "No puedes moverte."
+   ]
+  ],
+  [
+   37.35,
+   38.78,
+   [
+    "Pero la",
+    "película sigue."
+   ]
+  ],
+  [
+   39.12,
+   41.43,
+   [
+    "La sombra",
+    "gira hacia ti."
+   ]
+  ],
+  [
+   41.87,
+   43.31,
+   [
+    "Sale de la pantalla."
+   ]
+  ],
+  [
+   44.05,
+   45.81,
+   [
+    "No pausaste",
+    "tu muerte."
+   ]
+  ],
+  [
+   46.25,
+   48.76,
+   [
+    "Pausaste...",
+    "la realidad."
+   ]
+  ]
+ ]
+}

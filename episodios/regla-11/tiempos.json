@@ -1,0 +1,926 @@
+{
+ "huella": "7335f54050756f78",
+ "fin": 68.91666666666667,
+ "pausas": 1,
+ "toma": "voz/toma-128039ef30ea59e7.wav",
+ "diferencias": 0,
+ "revisarDeOido": [],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 2.25
+  },
+  {
+   "n": 2,
+   "desde": 2.25,
+   "hasta": 5.25
+  },
+  {
+   "n": 3,
+   "desde": 5.25,
+   "hasta": 7.333333333333333
+  },
+  {
+   "n": 4,
+   "desde": 7.333333333333333,
+   "hasta": 10.375
+  },
+  {
+   "n": 5,
+   "desde": 10.375,
+   "hasta": 12.583333333333334
+  },
+  {
+   "n": 6,
+   "desde": 12.583333333333334,
+   "hasta": 14.958333333333334
+  },
+  {
+   "n": 7,
+   "desde": 14.958333333333334,
+   "hasta": 16.875
+  },
+  {
+   "n": 8,
+   "desde": 16.875,
+   "hasta": 20.083333333333332
+  },
+  {
+   "n": 9,
+   "desde": 20.083333333333332,
+   "hasta": 21.833333333333332
+  },
+  {
+   "n": 10,
+   "desde": 21.833333333333332,
+   "hasta": 24.666666666666668
+  },
+  {
+   "n": 11,
+   "desde": 24.666666666666668,
+   "hasta": 27.416666666666668
+  },
+  {
+   "n": 12,
+   "desde": 27.416666666666668,
+   "hasta": 28.5
+  },
+  {
+   "n": 13,
+   "desde": 28.5,
+   "hasta": 31.166666666666668
+  },
+  {
+   "n": 14,
+   "desde": 31.166666666666668,
+   "hasta": 32.75
+  },
+  {
+   "n": 15,
+   "desde": 32.75,
+   "hasta": 34.375
+  },
+  {
+   "n": 16,
+   "desde": 34.375,
+   "hasta": 37.791666666666664
+  },
+  {
+   "n": 17,
+   "desde": 37.791666666666664,
+   "hasta": 40.416666666666664
+  },
+  {
+   "n": 18,
+   "desde": 40.416666666666664,
+   "hasta": 42.416666666666664
+  },
+  {
+   "n": 19,
+   "desde": 42.416666666666664,
+   "hasta": 45.25
+  },
+  {
+   "n": 20,
+   "desde": 45.25,
+   "hasta": 46.75
+  },
+  {
+   "n": 21,
+   "desde": 46.75,
+   "hasta": 50.291666666666664
+  },
+  {
+   "n": 22,
+   "desde": 50.291666666666664,
+   "hasta": 52.958333333333336
+  },
+  {
+   "n": 23,
+   "desde": 52.958333333333336,
+   "hasta": 55
+  },
+  {
+   "n": 24,
+   "desde": 55,
+   "hasta": 57.666666666666664
+  },
+  {
+   "n": 25,
+   "desde": 57.666666666666664,
+   "hasta": 60.75
+  },
+  {
+   "n": 26,
+   "desde": 60.75,
+   "hasta": 63.416666666666664
+  },
+  {
+   "n": 27,
+   "desde": 63.416666666666664,
+   "hasta": 65.91666666666667
+  },
+  {
+   "n": 28,
+   "desde": 65.91666666666667,
+   "hasta": 68.91666666666667
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cada vez que encendía la luz,",
+   "desde": 0,
+   "hasta": 1.99
+  },
+  {
+   "texto": "esa cosa estaba más cerca de mí.",
+   "desde": 2.39,
+   "hasta": 4.59
+  },
+  {
+   "texto": "Es mi primera noche como guardia.",
+   "desde": 5.39,
+   "hasta": 6.87
+  },
+  {
+   "texto": "Apago el pasillo. Desaparece.",
+   "desde": 7.47,
+   "hasta": 10.04
+  },
+  {
+   "texto": "Solo aparece si hay luz.",
+   "desde": 10.54,
+   "hasta": 12.15
+  },
+  {
+   "texto": "Apago todas las luces del edificio.",
+   "desde": 12.75,
+   "hasta": 14.21
+  },
+  {
+   "texto": "Alguien grita desde la habitación cuatro.",
+   "desde": 15.11,
+   "hasta": 16.51
+  },
+  {
+   "texto": "¡Ayúdame! ¡Por favor, enciende la luz!",
+   "desde": 17.01,
+   "hasta": 19.75
+  },
+  {
+   "texto": "La cámara no muestra nada.",
+   "desde": 20.25,
+   "hasta": 21.4
+  },
+  {
+   "texto": "Si enciendo, entra esa cosa.",
+   "desde": 22,
+   "hasta": 24.22
+  },
+  {
+   "texto": "Si no, alguien podría morir.",
+   "desde": 24.82,
+   "hasta": 26.78
+  },
+  {
+   "texto": "¿Qué harías tú?",
+   "desde": 27.58,
+   "hasta": 28.17
+  },
+  {
+   "texto": "¡Hay algo aquí conmigo!",
+   "desde": 31.17,
+   "hasta": 32.32
+  },
+  {
+   "texto": "Decido no encenderla.",
+   "desde": 32.92,
+   "hasta": 33.81
+  },
+  {
+   "texto": "Activo la visión nocturna. Ve a oscuras.",
+   "desde": 34.51,
+   "hasta": 37.13
+  },
+  {
+   "texto": "Cada vez que encendía la luz,",
+   "desde": 40.43,
+   "hasta": 42.16
+  },
+  {
+   "texto": "esa cosa estaba más cerca de mí.",
+   "desde": 42.56,
+   "hasta": 44.49
+  },
+  {
+   "texto": "Es mi propia voz.",
+   "desde": 45.39,
+   "hasta": 46.12
+  },
+  {
+   "texto": "Apago todas las luces... menos una.",
+   "desde": 46.92,
+   "hasta": 49.66
+  },
+  {
+   "texto": "Siento que alguien respira detrás de mí.",
+   "desde": 52.96,
+   "hasta": 54.57
+  },
+  {
+   "texto": "¡Ayúdame! ¡Por favor, enciende la luz!",
+   "desde": 57.67,
+   "hasta": 60.41
+  }
+ ],
+ "palabras": [
+  {
+   "w": "cada",
+   "t": 0
+  },
+  {
+   "w": "vez",
+   "t": 0.4
+  },
+  {
+   "w": "que",
+   "t": 0.56
+  },
+  {
+   "w": "encendia",
+   "t": 0.8
+  },
+  {
+   "w": "la",
+   "t": 1.44
+  },
+  {
+   "w": "luz",
+   "t": 1.68
+  },
+  {
+   "w": "esa",
+   "t": 2.39
+  },
+  {
+   "w": "cosa",
+   "t": 2.79
+  },
+  {
+   "w": "estaba",
+   "t": 3.11
+  },
+  {
+   "w": "mas",
+   "t": 3.59
+  },
+  {
+   "w": "cerca",
+   "t": 3.83
+  },
+  {
+   "w": "de",
+   "t": 4.23
+  },
+  {
+   "w": "mi",
+   "t": 4.55
+  },
+  {
+   "w": "es",
+   "t": 5.39
+  },
+  {
+   "w": "mi",
+   "t": 5.48
+  },
+  {
+   "w": "primera",
+   "t": 5.64
+  },
+  {
+   "w": "noche",
+   "t": 6.04
+  },
+  {
+   "w": "como",
+   "t": 6.36
+  },
+  {
+   "w": "guardia",
+   "t": 6.6
+  },
+  {
+   "w": "apago",
+   "t": 7.47
+  },
+  {
+   "w": "el",
+   "t": 7.81
+  },
+  {
+   "w": "pasillo",
+   "t": 7.97
+  },
+  {
+   "w": "desaparece",
+   "t": 9.25
+  },
+  {
+   "w": "solo",
+   "t": 10.54
+  },
+  {
+   "w": "aparece",
+   "t": 10.88
+  },
+  {
+   "w": "si",
+   "t": 11.52
+  },
+  {
+   "w": "hay",
+   "t": 11.68
+  },
+  {
+   "w": "luz",
+   "t": 12
+  },
+  {
+   "w": "apago",
+   "t": 12.75
+  },
+  {
+   "w": "todas",
+   "t": 13.06
+  },
+  {
+   "w": "las",
+   "t": 13.3
+  },
+  {
+   "w": "luces",
+   "t": 13.38
+  },
+  {
+   "w": "del",
+   "t": 13.7
+  },
+  {
+   "w": "edificio",
+   "t": 13.86
+  },
+  {
+   "w": "alguien",
+   "t": 15.11
+  },
+  {
+   "w": "grita",
+   "t": 15.21
+  },
+  {
+   "w": "desde",
+   "t": 15.61
+  },
+  {
+   "w": "la",
+   "t": 15.77
+  },
+  {
+   "w": "habitacion",
+   "t": 15.93
+  },
+  {
+   "w": "cuatro",
+   "t": 16.41
+  },
+  {
+   "w": "ayudame",
+   "t": 17.01
+  },
+  {
+   "w": "por",
+   "t": 18.19
+  },
+  {
+   "w": "favor",
+   "t": 18.43
+  },
+  {
+   "w": "enciende",
+   "t": 18.83
+  },
+  {
+   "w": "la",
+   "t": 19.47
+  },
+  {
+   "w": "luz",
+   "t": 19.63
+  },
+  {
+   "w": "la",
+   "t": 20.25
+  },
+  {
+   "w": "camara",
+   "t": 20.25
+  },
+  {
+   "w": "no",
+   "t": 20.64
+  },
+  {
+   "w": "muestra",
+   "t": 20.8
+  },
+  {
+   "w": "nada",
+   "t": 21.36
+  },
+  {
+   "w": "si",
+   "t": 22
+  },
+  {
+   "w": "enciendo",
+   "t": 22.15
+  },
+  {
+   "w": "entra",
+   "t": 23.27
+  },
+  {
+   "w": "esa",
+   "t": 23.83
+  },
+  {
+   "w": "cosa",
+   "t": 24.15
+  },
+  {
+   "w": "si",
+   "t": 24.82
+  },
+  {
+   "w": "no",
+   "t": 24.97
+  },
+  {
+   "w": "alguien",
+   "t": 25.69
+  },
+  {
+   "w": "podria",
+   "t": 26.17
+  },
+  {
+   "w": "morir",
+   "t": 26.57
+  },
+  {
+   "w": "que",
+   "t": 27.58
+  },
+  {
+   "w": "harias",
+   "t": 27.65
+  },
+  {
+   "w": "tu",
+   "t": 28.13
+  },
+  {
+   "w": "hay",
+   "t": 31.17
+  },
+  {
+   "w": "algo",
+   "t": 31.46
+  },
+  {
+   "w": "aqui",
+   "t": 31.78
+  },
+  {
+   "w": "conmigo",
+   "t": 32.02
+  },
+  {
+   "w": "decido",
+   "t": 32.92
+  },
+  {
+   "w": "no",
+   "t": 33.21
+  },
+  {
+   "w": "encenderla",
+   "t": 33.37
+  },
+  {
+   "w": "activo",
+   "t": 34.51
+  },
+  {
+   "w": "la",
+   "t": 34.84
+  },
+  {
+   "w": "vision",
+   "t": 34.92
+  },
+  {
+   "w": "nocturna",
+   "t": 35.16
+  },
+  {
+   "w": "ve",
+   "t": 36.2
+  },
+  {
+   "w": "a",
+   "t": 36.52
+  },
+  {
+   "w": "oscuras",
+   "t": 36.68
+  },
+  {
+   "w": "cada",
+   "t": 40.43
+  },
+  {
+   "w": "vez",
+   "t": 40.61
+  },
+  {
+   "w": "que",
+   "t": 40.85
+  },
+  {
+   "w": "encendia",
+   "t": 41.09
+  },
+  {
+   "w": "la",
+   "t": 41.73
+  },
+  {
+   "w": "luz",
+   "t": 41.97
+  },
+  {
+   "w": "esa",
+   "t": 42.56
+  },
+  {
+   "w": "cosa",
+   "t": 42.84
+  },
+  {
+   "w": "estaba",
+   "t": 43.16
+  },
+  {
+   "w": "mas",
+   "t": 43.64
+  },
+  {
+   "w": "cerca",
+   "t": 43.8
+  },
+  {
+   "w": "de",
+   "t": 44.2
+  },
+  {
+   "w": "mi",
+   "t": 44.44
+  },
+  {
+   "w": "es",
+   "t": 45.39
+  },
+  {
+   "w": "mi",
+   "t": 45.46
+  },
+  {
+   "w": "propia",
+   "t": 45.62
+  },
+  {
+   "w": "voz",
+   "t": 46.02
+  },
+  {
+   "w": "apago",
+   "t": 46.92
+  },
+  {
+   "w": "todas",
+   "t": 47.38
+  },
+  {
+   "w": "las",
+   "t": 47.62
+  },
+  {
+   "w": "luces",
+   "t": 47.78
+  },
+  {
+   "w": "menos",
+   "t": 48.98
+  },
+  {
+   "w": "una",
+   "t": 49.54
+  },
+  {
+   "w": "siento",
+   "t": 52.96
+  },
+  {
+   "w": "que",
+   "t": 53.09
+  },
+  {
+   "w": "alguien",
+   "t": 53.33
+  },
+  {
+   "w": "respira",
+   "t": 53.57
+  },
+  {
+   "w": "detras",
+   "t": 54.05
+  },
+  {
+   "w": "de",
+   "t": 54.37
+  },
+  {
+   "w": "mi",
+   "t": 54.53
+  },
+  {
+   "w": "ayudame",
+   "t": 57.67
+  },
+  {
+   "w": "por",
+   "t": 58.84
+  },
+  {
+   "w": "favor",
+   "t": 59.08
+  },
+  {
+   "w": "enciende",
+   "t": 59.48
+  },
+  {
+   "w": "la",
+   "t": 60.04
+  },
+  {
+   "w": "luz",
+   "t": 60.12
+  }
+ ],
+ "subs": [
+  [
+   0,
+   2.29,
+   [
+    "Cada vez que",
+    "encendía la luz,"
+   ]
+  ],
+  [
+   2.33,
+   4.89,
+   [
+    "esa cosa estaba",
+    "más cerca de mí."
+   ]
+  ],
+  [
+   5.33,
+   7.17,
+   [
+    "Es mi primera",
+    "noche como guardia."
+   ]
+  ],
+  [
+   7.41,
+   10.34,
+   [
+    "Apago el pasillo.",
+    "Desaparece."
+   ]
+  ],
+  [
+   10.48,
+   12.45,
+   [
+    "Solo aparece",
+    "si hay luz."
+   ]
+  ],
+  [
+   12.69,
+   14.51,
+   [
+    "Apago todas las",
+    "luces del edificio."
+   ]
+  ],
+  [
+   15.05,
+   16.41,
+   [
+    "Alguien grita",
+    "desde la habitación"
+   ]
+  ],
+  [
+   16.41,
+   16.81,
+   [
+    "cuatro."
+   ]
+  ],
+  [
+   16.95,
+   19.63,
+   [
+    "¡Ayúdame! ¡Por",
+    "favor, enciende la"
+   ]
+  ],
+  [
+   19.63,
+   20.05,
+   [
+    "luz!"
+   ]
+  ],
+  [
+   20.19,
+   21.7,
+   [
+    "La cámara no",
+    "muestra nada."
+   ]
+  ],
+  [
+   21.94,
+   24.52,
+   [
+    "Si enciendo,",
+    "entra esa cosa."
+   ]
+  ],
+  [
+   24.76,
+   27.08,
+   [
+    "Si no, alguien",
+    "podría morir."
+   ]
+  ],
+  [
+   27.52,
+   28.47,
+   [
+    "¿Qué harías tú?"
+   ]
+  ],
+  [
+   31.11,
+   32.62,
+   [
+    "¡Hay algo",
+    "aquí conmigo!"
+   ]
+  ],
+  [
+   32.86,
+   34.11,
+   [
+    "Decido no",
+    "encenderla."
+   ]
+  ],
+  [
+   34.45,
+   36.68,
+   [
+    "Activo la visión",
+    "nocturna. Ve a"
+   ]
+  ],
+  [
+   36.68,
+   37.43,
+   [
+    "oscuras."
+   ]
+  ],
+  [
+   40.37,
+   42.46,
+   [
+    "Cada vez que",
+    "encendía la luz,"
+   ]
+  ],
+  [
+   42.5,
+   44.79,
+   [
+    "esa cosa estaba",
+    "más cerca de mí."
+   ]
+  ],
+  [
+   45.33,
+   46.42,
+   [
+    "Es mi propia voz."
+   ]
+  ],
+  [
+   46.86,
+   49.96,
+   [
+    "Apago todas las",
+    "luces... menos una."
+   ]
+  ],
+  [
+   52.9,
+   54.53,
+   [
+    "Siento que alguien",
+    "respira detrás de"
+   ]
+  ],
+  [
+   54.53,
+   54.87,
+   [
+    "mí."
+   ]
+  ],
+  [
+   57.61,
+   60.12,
+   [
+    "¡Ayúdame! ¡Por",
+    "favor, enciende la"
+   ]
+  ],
+  [
+   60.12,
+   60.71,
+   [
+    "luz!"
+   ]
+  ],
+  [
+   65.85,
+   68.76,
+   [
+    "¡Ayúdame! ¡Por favor,",
+    "enciende la luz!"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Tres golpes.", "plano": 1, "pausa": 0.5 },
+    { "texto": "Nadie más vive aquí.", "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Cada noche abres.", "plano": 2, "pausa": 0.4 },
+    { "texto": "Nunca hay nadie.", "pausa": 0.6 },
+    { "texto": "Así que instalas una cámara.", "plano": 3, "pausa": 0.6 },
+    { "texto": "El anterior inquilino dejó tres reglas.", "plano": 4, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "No abras.", "plano": 5, "pausa": 0.5, "subtitulo": false },
+    { "texto": "No respondas.", "pausa": 0.7, "subtitulo": false }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Entonces, vuelven a golpear.", "plano": 6, "pausa": 0.6 },
+    { "texto": "Pero esta vez ves quién es. <short pause>", "plano": 7, "pausa": 0.8 },
+    { "texto": "Está dentro de tu cuarto.", "plano": 8, "pausa": 1.0 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 9 },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Entonces recuerdas la última regla.", "plano": 10, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Si te mira... tapa la lente.", "plano": 11, "pausa": 0.8, "subtitulo": false }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "La tapas.", "plano": 12, "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "quiet relief, exhaling",
+   "tramos": [
+    { "texto": "Los golpes se detienen. <short pause>", "plano": 13, "pausa": 1.0 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 14 },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Ahora golpean tu cabecera.", "plano": 15, "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Destapas la cámara.", "plano": 16, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "No te estaba grabando.", "plano": 17, "pausa": 0.4 },
+    { "texto": "Lo estaba vigilando.", "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Y tú acabas de dejarlo acercarse.", "plano": 18, "pausa": 0.4 }
+   ]
+  }
+ ],
+ "extras": []
+}

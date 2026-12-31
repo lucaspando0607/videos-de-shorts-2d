@@ -1,0 +1,74 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "La cámara siete muestra tu muerte.", "plano": 1, "pausa": 0.6 },
+    { "texto": "Pero todavía te quedan cinco segundos.", "plano": 2, "pausa": 1 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Un minuto antes, todo parecía normal.", "plano": 3, "pausa": 0.6 },
+    { "texto": "El encargado te dejó tres reglas.", "plano": 4, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Uno.", "plano": 5, "pausa": 0.5, "subtitulo": false },
+    { "texto": "No mires la cámara siete.", "pausa": 0.7 },
+    { "texto": "Dos.", "plano": 6, "pausa": 0.5, "subtitulo": false },
+    { "texto": "No abandones tu puesto hasta el relevo.", "pausa": 0.7 },
+    { "texto": "Tres.", "plano": 7, "pausa": 0.5, "subtitulo": false },
+    { "texto": "Si las cámaras pierden señal," },
+    { "texto": "desbloquea la puerta de servicio.", "plano": 8, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Entonces empiezan a apagarse.", "plano": 9, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Todos, menos uno.", "plano": 10, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Obedeces la tercera regla.", "plano": 11, "pausa": 0.5 }
+   ]
+  },
+  { "silencio": 2.2, "plano": 12 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Y cometes el error de mirar la siete. <short pause>", "plano": 13, "pausa": 0.9 },
+    { "texto": "Eres tú.", "plano": 14, "pausa": 0.6 },
+    { "texto": "Dentro de cinco segundos.", "pausa": 0.8 },
+    { "texto": "Intentas cerrar la puerta.", "plano": 15, "pausa": 0.5 },
+    { "texto": "Demasiado tarde.", "pausa": 0.6 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 16 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "La tercera regla no era una salida de emergencia. <short pause>", "plano": 17, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Era una invitación.", "plano": 18, "pausa": 0.5 }
+   ]
+  }
+ ],
+ "extras": []
+}

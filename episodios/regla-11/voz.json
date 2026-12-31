@@ -1,0 +1,114 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Cada vez que encendía la luz,", "plano": 1, "pausa": 0.4 },
+    { "texto": "esa cosa estaba más cerca de mí.", "plano": 2, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Es mi primera noche como guardia.", "plano": 3, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Apago el pasillo. Desaparece.", "plano": 4, "pausa": 0.5 },
+    { "texto": "Solo aparece si hay luz.", "plano": 5, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Apago todas las luces del edificio. <short pause>", "plano": 6, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Alguien grita desde la habitación cuatro.", "plano": 7, "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "desperate, breaking voice, shouting for help",
+   "tramos": [
+    { "texto": "¡Ayúdame! ¡Por favor, enciende la luz!", "plano": 8, "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "La cámara no muestra nada.", "plano": 9, "pausa": 0.6 },
+    { "texto": "Si enciendo, entra esa cosa.", "plano": 10, "pausa": 0.6 },
+    { "texto": "Si no, alguien podría morir. <short pause>", "plano": 11, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "¿Qué harías tú? <short pause>", "plano": 12, "pausa": 0.5 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 13 },
+  {
+   "estilo": "terrified, desperate, screaming for help",
+   "tramos": [
+    { "texto": "¡Hay algo aquí conmigo!", "plano": 14, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Decido no encenderla.", "plano": 15, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Activo la visión nocturna. Ve a oscuras. <short pause>", "plano": 16, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 17 },
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Cada vez que encendía la luz,", "plano": 18, "pausa": 0.4 },
+    { "texto": "esa cosa estaba más cerca de mí.", "plano": 19, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Es mi propia voz. <short pause>", "plano": 20, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Apago todas las luces... menos una.", "plano": 21, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 22 },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Siento que alguien respira detrás de mí.", "plano": 23, "pausa": 0.6 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 24 },
+  {
+   "estilo": "desperate, breaking voice, screaming for help",
+   "tramos": [
+    { "texto": "¡Ayúdame! ¡Por favor, enciende la luz!", "plano": 25, "pausa": 0.5 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 26 },
+  { "silencio": 2.5, "plano": 27 },
+  { "silencio": 3, "plano": 28, "subtitulo": [ "¡Ayúdame! ¡Por favor,", "enciende la luz!" ] }
+ ],
+ "extras": []
+}

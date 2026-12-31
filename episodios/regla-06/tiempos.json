@@ -1,0 +1,573 @@
+{
+ "huella": "ae7e0cc5ea4b23cb",
+ "fin": 45.916666666666664,
+ "pausas": 1,
+ "toma": "voz/toma-261fb0ff9edfe2f9.wav",
+ "diferencias": 2,
+ "revisarDeOido": [
+  "A la mañana siguiente, estaba más cerca."
+ ],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 3.875
+  },
+  {
+   "n": 2,
+   "desde": 3.875,
+   "hasta": 8
+  },
+  {
+   "n": 3,
+   "desde": 8,
+   "hasta": 10.958333333333334
+  },
+  {
+   "n": 4,
+   "desde": 10.958333333333334,
+   "hasta": 13.041666666666666
+  },
+  {
+   "n": 5,
+   "desde": 13.041666666666666,
+   "hasta": 15.166666666666666
+  },
+  {
+   "n": 6,
+   "desde": 15.166666666666666,
+   "hasta": 19.458333333333332
+  },
+  {
+   "n": 7,
+   "desde": 19.458333333333332,
+   "hasta": 21.791666666666668
+  },
+  {
+   "n": 8,
+   "desde": 21.791666666666668,
+   "hasta": 23.166666666666668
+  },
+  {
+   "n": 9,
+   "desde": 23.166666666666668,
+   "hasta": 24.791666666666668
+  },
+  {
+   "n": 10,
+   "desde": 24.791666666666668,
+   "hasta": 27.583333333333332
+  },
+  {
+   "n": 11,
+   "desde": 27.583333333333332,
+   "hasta": 29.333333333333332
+  },
+  {
+   "n": 12,
+   "desde": 29.333333333333332,
+   "hasta": 31.708333333333332
+  },
+  {
+   "n": 13,
+   "desde": 31.708333333333332,
+   "hasta": 33.333333333333336
+  },
+  {
+   "n": 14,
+   "desde": 33.333333333333336,
+   "hasta": 35.541666666666664
+  },
+  {
+   "n": 15,
+   "desde": 35.541666666666664,
+   "hasta": 38.291666666666664
+  },
+  {
+   "n": 16,
+   "desde": 38.291666666666664,
+   "hasta": 40.916666666666664
+  },
+  {
+   "n": 17,
+   "desde": 40.916666666666664,
+   "hasta": 43.416666666666664
+  },
+  {
+   "n": 18,
+   "desde": 43.416666666666664,
+   "hasta": 45.916666666666664
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Posaron seis. Hay siete.",
+   "desde": 0,
+   "hasta": 3.12
+  },
+  {
+   "texto": "Tú sacaste la foto.",
+   "desde": 4.02,
+   "hasta": 5.15
+  },
+  {
+   "texto": "Esa puerta estaba vacía.",
+   "desde": 5.6,
+   "hasta": 7.35
+  },
+  {
+   "texto": "A la mañana siguiente, estaba más cerca.",
+   "desde": 8.15,
+   "hasta": 10.42
+  },
+  {
+   "texto": "Nadie más había cambiado de sitio.",
+   "desde": 11.12,
+   "hasta": 12.51
+  },
+  {
+   "texto": "Así que decidiste esconderla.",
+   "desde": 13.21,
+   "hasta": 14.53
+  },
+  {
+   "texto": "Esa noche, escuchaste una cámara.",
+   "desde": 15.33,
+   "hasta": 18.8
+  },
+  {
+   "texto": "Abriste el cajón.",
+   "desde": 21.8,
+   "hasta": 22.53
+  },
+  {
+   "texto": "Ya no estaba tu familia.",
+   "desde": 23.33,
+   "hasta": 24.35
+  },
+  {
+   "texto": "Alguien había fotografiado tu habitación.",
+   "desde": 24.95,
+   "hasta": 26.92
+  },
+  {
+   "texto": "Miraste hacia la puerta.",
+   "desde": 27.72,
+   "hasta": 28.69
+  },
+  {
+   "texto": "La foto volvió a cambiar.",
+   "desde": 31.69,
+   "hasta": 32.79
+  },
+  {
+   "texto": "Reconociste tu pulsera.",
+   "desde": 33.49,
+   "hasta": 34.81
+  },
+  {
+   "texto": "La habían tomado desde detrás de ti.",
+   "desde": 35.71,
+   "hasta": 37.33
+  }
+ ],
+ "palabras": [
+  {
+   "w": "posaron",
+   "t": 0
+  },
+  {
+   "w": "seis",
+   "t": 0.72
+  },
+  {
+   "w": "hay",
+   "t": 2.32
+  },
+  {
+   "w": "siete",
+   "t": 2.8
+  },
+  {
+   "w": "tu",
+   "t": 4.02
+  },
+  {
+   "w": "sacaste",
+   "t": 4.14
+  },
+  {
+   "w": "la",
+   "t": 4.78
+  },
+  {
+   "w": "foto",
+   "t": 4.94
+  },
+  {
+   "w": "esa",
+   "t": 5.6
+  },
+  {
+   "w": "puerta",
+   "t": 5.87
+  },
+  {
+   "w": "estaba",
+   "t": 6.51
+  },
+  {
+   "w": "vacia",
+   "t": 6.91
+  },
+  {
+   "w": "a",
+   "t": 8.15
+  },
+  {
+   "w": "la",
+   "t": 8.15
+  },
+  {
+   "w": "manana",
+   "t": 8.27
+  },
+  {
+   "w": "siguiente",
+   "t": 8.67
+  },
+  {
+   "w": "estaba",
+   "t": 9.55
+  },
+  {
+   "w": "mas",
+   "t": 10.03
+  },
+  {
+   "w": "cerca",
+   "t": 10.27
+  },
+  {
+   "w": "nadie",
+   "t": 11.12
+  },
+  {
+   "w": "mas",
+   "t": 11.26
+  },
+  {
+   "w": "habia",
+   "t": 11.5
+  },
+  {
+   "w": "cambiado",
+   "t": 11.74
+  },
+  {
+   "w": "de",
+   "t": 12.14
+  },
+  {
+   "w": "sitio",
+   "t": 12.38
+  },
+  {
+   "w": "asi",
+   "t": 13.21
+  },
+  {
+   "w": "que",
+   "t": 13.28
+  },
+  {
+   "w": "decidiste",
+   "t": 13.44
+  },
+  {
+   "w": "esconderla",
+   "t": 14.08
+  },
+  {
+   "w": "esa",
+   "t": 15.33
+  },
+  {
+   "w": "noche",
+   "t": 15.59
+  },
+  {
+   "w": "escuchaste",
+   "t": 16.39
+  },
+  {
+   "w": "una",
+   "t": 17.19
+  },
+  {
+   "w": "camara",
+   "t": 17.35
+  },
+  {
+   "w": "abriste",
+   "t": 21.8
+  },
+  {
+   "w": "el",
+   "t": 22.09
+  },
+  {
+   "w": "cajon",
+   "t": 22.25
+  },
+  {
+   "w": "ya",
+   "t": 23.33
+  },
+  {
+   "w": "no",
+   "t": 23.33
+  },
+  {
+   "w": "estaba",
+   "t": 23.57
+  },
+  {
+   "w": "tu",
+   "t": 23.89
+  },
+  {
+   "w": "familia",
+   "t": 24.13
+  },
+  {
+   "w": "alguien",
+   "t": 24.95
+  },
+  {
+   "w": "habia",
+   "t": 25.22
+  },
+  {
+   "w": "fotografiado",
+   "t": 25.54
+  },
+  {
+   "w": "tu",
+   "t": 26.26
+  },
+  {
+   "w": "habitacion",
+   "t": 26.42
+  },
+  {
+   "w": "miraste",
+   "t": 27.72
+  },
+  {
+   "w": "hacia",
+   "t": 28.07
+  },
+  {
+   "w": "la",
+   "t": 28.39
+  },
+  {
+   "w": "puerta",
+   "t": 28.55
+  },
+  {
+   "w": "la",
+   "t": 31.69
+  },
+  {
+   "w": "foto",
+   "t": 31.69
+  },
+  {
+   "w": "volvio",
+   "t": 31.99
+  },
+  {
+   "w": "a",
+   "t": 32.47
+  },
+  {
+   "w": "cambiar",
+   "t": 32.55
+  },
+  {
+   "w": "reconociste",
+   "t": 33.49
+  },
+  {
+   "w": "tu",
+   "t": 34.23
+  },
+  {
+   "w": "pulsera",
+   "t": 34.39
+  },
+  {
+   "w": "la",
+   "t": 35.71
+  },
+  {
+   "w": "habian",
+   "t": 35.71
+  },
+  {
+   "w": "tomado",
+   "t": 36.11
+  },
+  {
+   "w": "desde",
+   "t": 36.43
+  },
+  {
+   "w": "detras",
+   "t": 36.67
+  },
+  {
+   "w": "de",
+   "t": 36.99
+  },
+  {
+   "w": "ti",
+   "t": 37.07
+  }
+ ],
+ "subs": [
+  [
+   0,
+   3.42,
+   [
+    "Posaron seis.",
+    "Hay siete."
+   ]
+  ],
+  [
+   3.96,
+   5.45,
+   [
+    "Tú sacaste la foto."
+   ]
+  ],
+  [
+   5.54,
+   7.65,
+   [
+    "Esa puerta",
+    "estaba vacía."
+   ]
+  ],
+  [
+   8.09,
+   10.27,
+   [
+    "A la mañana",
+    "siguiente, estaba más"
+   ]
+  ],
+  [
+   10.27,
+   10.72,
+   [
+    "cerca."
+   ]
+  ],
+  [
+   11.06,
+   12.81,
+   [
+    "Nadie más había",
+    "cambiado de sitio."
+   ]
+  ],
+  [
+   13.15,
+   14.83,
+   [
+    "Así que decidiste",
+    "esconderla."
+   ]
+  ],
+  [
+   15.27,
+   19.1,
+   [
+    "Esa noche, escuchaste",
+    "una cámara."
+   ]
+  ],
+  [
+   21.74,
+   22.83,
+   [
+    "Abriste el cajón."
+   ]
+  ],
+  [
+   23.27,
+   24.65,
+   [
+    "Ya no estaba",
+    "tu familia."
+   ]
+  ],
+  [
+   24.89,
+   26.42,
+   [
+    "Alguien había",
+    "fotografiado tu"
+   ]
+  ],
+  [
+   26.42,
+   27.22,
+   [
+    "habitación."
+   ]
+  ],
+  [
+   27.66,
+   28.99,
+   [
+    "Miraste hacia",
+    "la puerta."
+   ]
+  ],
+  [
+   31.63,
+   33.09,
+   [
+    "La foto volvió",
+    "a cambiar."
+   ]
+  ],
+  [
+   33.43,
+   35.11,
+   [
+    "Reconociste",
+    "tu pulsera."
+   ]
+  ],
+  [
+   35.65,
+   37.63,
+   [
+    "La habían tomado",
+    "desde detrás de ti."
+   ]
+  ],
+  [
+   40.87,
+   43.28,
+   [
+    "Ahora sonríe."
+   ]
+  ]
+ ]
+}

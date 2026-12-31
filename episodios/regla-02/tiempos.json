@@ -1,0 +1,692 @@
+{
+ "huella": "d22aface9f3b047b",
+ "fin": 54.208333333333336,
+ "pausas": 0.781,
+ "toma": "voz/toma-17fb9a74b5766495.wav",
+ "diferencias": 0,
+ "revisarDeOido": [],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 4.25
+  },
+  {
+   "n": 2,
+   "desde": 4.25,
+   "hasta": 6.791666666666667
+  },
+  {
+   "n": 3,
+   "desde": 6.791666666666667,
+   "hasta": 11.583333333333334
+  },
+  {
+   "n": 4,
+   "desde": 11.583333333333334,
+   "hasta": 15.25
+  },
+  {
+   "n": 5,
+   "desde": 15.25,
+   "hasta": 18.125
+  },
+  {
+   "n": 6,
+   "desde": 18.125,
+   "hasta": 22.291666666666668
+  },
+  {
+   "n": 7,
+   "desde": 22.291666666666668,
+   "hasta": 27.666666666666668
+  },
+  {
+   "n": 8,
+   "desde": 27.666666666666668,
+   "hasta": 31.708333333333332
+  },
+  {
+   "n": 9,
+   "desde": 31.708333333333332,
+   "hasta": 33.416666666666664
+  },
+  {
+   "n": 10,
+   "desde": 33.416666666666664,
+   "hasta": 35.375
+  },
+  {
+   "n": 11,
+   "desde": 35.375,
+   "hasta": 37.416666666666664
+  },
+  {
+   "n": 12,
+   "desde": 37.416666666666664,
+   "hasta": 39
+  },
+  {
+   "n": 13,
+   "desde": 39,
+   "hasta": 40.333333333333336
+  },
+  {
+   "n": 14,
+   "desde": 40.333333333333336,
+   "hasta": 42.583333333333336
+  },
+  {
+   "n": 15,
+   "desde": 42.583333333333336,
+   "hasta": 45.416666666666664
+  },
+  {
+   "n": 16,
+   "desde": 45.416666666666664,
+   "hasta": 47.5
+  },
+  {
+   "n": 17,
+   "desde": 47.5,
+   "hasta": 49.208333333333336
+  },
+  {
+   "n": 18,
+   "desde": 49.208333333333336,
+   "hasta": 52.166666666666664
+  },
+  {
+   "n": 19,
+   "desde": 52.166666666666664,
+   "hasta": 54.208333333333336
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El lunes, este hotel tenía seis puertas.",
+   "desde": 0,
+   "hasta": 3.98
+  },
+  {
+   "texto": "Hoy tiene diez.",
+   "desde": 4.409,
+   "hasta": 6.379
+  },
+  {
+   "texto": "Y de la última vienen tres golpes.",
+   "desde": 6.926,
+   "hasta": 11.116
+  },
+  {
+   "texto": "En recepción hay tres reglas.",
+   "desde": 11.741,
+   "hasta": 14.931
+  },
+  {
+   "texto": "Uno.",
+   "desde": 15.399,
+   "hasta": 15.849
+  },
+  {
+   "texto": "Cuenta las puertas al llegar.",
+   "desde": 16.239,
+   "hasta": 17.729
+  },
+  {
+   "texto": "Dos.",
+   "desde": 18.276,
+   "hasta": 18.666
+  },
+  {
+   "texto": "De madrugada, no abras ninguna.",
+   "desde": 19.056,
+   "hasta": 21.906
+  },
+  {
+   "texto": "Tres.",
+   "desde": 22.453,
+   "hasta": 22.953
+  },
+  {
+   "texto": "Si reconoces una voz, respóndele sin abrir.",
+   "desde": 23.265,
+   "hasta": 27.435
+  },
+  {
+   "texto": "Detrás de la última, una voz conocida.",
+   "desde": 27.825,
+   "hasta": 31.215
+  },
+  {
+   "texto": "Respondes:",
+   "desde": 33.402,
+   "hasta": 34.302
+  },
+  {
+   "texto": "Ya llegué.",
+   "desde": 34.575,
+   "hasta": 34.985
+  },
+  {
+   "texto": "El número de tu casa.",
+   "desde": 37.405,
+   "hasta": 38.615
+  },
+  {
+   "texto": "Vibra tu teléfono.",
+   "desde": 39.162,
+   "hasta": 40.102
+  },
+  {
+   "texto": "La cámara de tu entrada muestra",
+   "desde": 40.492,
+   "hasta": 42.522
+  },
+  {
+   "texto": "a alguien con tu uniforme.",
+   "desde": 42.632,
+   "hasta": 45.032
+  },
+  {
+   "texto": "Escuchas tu propia voz.",
+   "desde": 45.579,
+   "hasta": 46.949
+  },
+  {
+   "texto": "Y desde dentro, alguien abre.",
+   "desde": 49.213,
+   "hasta": 51.463
+  }
+ ],
+ "palabras": [
+  {
+   "w": "el",
+   "t": 0
+  },
+  {
+   "w": "lunes",
+   "t": 0.2
+  },
+  {
+   "w": "este",
+   "t": 1.16
+  },
+  {
+   "w": "hotel",
+   "t": 1.48
+  },
+  {
+   "w": "tenia",
+   "t": 1.96
+  },
+  {
+   "w": "seis",
+   "t": 2.52
+  },
+  {
+   "w": "puertas",
+   "t": 3.08
+  },
+  {
+   "w": "hoy",
+   "t": 4.409
+  },
+  {
+   "w": "tiene",
+   "t": 5.249
+  },
+  {
+   "w": "diez",
+   "t": 5.889
+  },
+  {
+   "w": "y",
+   "t": 7.296
+  },
+  {
+   "w": "de",
+   "t": 7.616
+  },
+  {
+   "w": "la",
+   "t": 7.856
+  },
+  {
+   "w": "ultima",
+   "t": 8.176
+  },
+  {
+   "w": "vienen",
+   "t": 9.376
+  },
+  {
+   "w": "tres",
+   "t": 9.936
+  },
+  {
+   "w": "golpes",
+   "t": 10.416
+  },
+  {
+   "w": "en",
+   "t": 12.101
+  },
+  {
+   "w": "recepcion",
+   "t": 12.421
+  },
+  {
+   "w": "hay",
+   "t": 13.701
+  },
+  {
+   "w": "tres",
+   "t": 14.021
+  },
+  {
+   "w": "reglas",
+   "t": 14.421
+  },
+  {
+   "w": "uno",
+   "t": 15.399
+  },
+  {
+   "w": "cuenta",
+   "t": 16.239
+  },
+  {
+   "w": "las",
+   "t": 16.579
+  },
+  {
+   "w": "puertas",
+   "t": 16.739
+  },
+  {
+   "w": "al",
+   "t": 17.219
+  },
+  {
+   "w": "llegar",
+   "t": 17.379
+  },
+  {
+   "w": "dos",
+   "t": 18.276
+  },
+  {
+   "w": "de",
+   "t": 19.276
+  },
+  {
+   "w": "madrugada",
+   "t": 19.516
+  },
+  {
+   "w": "no",
+   "t": 20.556
+  },
+  {
+   "w": "abras",
+   "t": 20.876
+  },
+  {
+   "w": "ninguna",
+   "t": 21.436
+  },
+  {
+   "w": "tres",
+   "t": 22.453
+  },
+  {
+   "w": "si",
+   "t": 23.525
+  },
+  {
+   "w": "reconoces",
+   "t": 23.765
+  },
+  {
+   "w": "una",
+   "t": 24.485
+  },
+  {
+   "w": "voz",
+   "t": 24.805
+  },
+  {
+   "w": "respondele",
+   "t": 25.445
+  },
+  {
+   "w": "sin",
+   "t": 26.485
+  },
+  {
+   "w": "abrir",
+   "t": 27.045
+  },
+  {
+   "w": "detras",
+   "t": 27.945
+  },
+  {
+   "w": "de",
+   "t": 28.505
+  },
+  {
+   "w": "la",
+   "t": 28.665
+  },
+  {
+   "w": "ultima",
+   "t": 28.905
+  },
+  {
+   "w": "una",
+   "t": 29.785
+  },
+  {
+   "w": "voz",
+   "t": 30.265
+  },
+  {
+   "w": "conocida",
+   "t": 30.585
+  },
+  {
+   "w": "respondes",
+   "t": 33.402
+  },
+  {
+   "w": "ya",
+   "t": 34.575
+  },
+  {
+   "w": "llegue",
+   "t": 34.715
+  },
+  {
+   "w": "el",
+   "t": 37.405
+  },
+  {
+   "w": "numero",
+   "t": 37.545
+  },
+  {
+   "w": "de",
+   "t": 38.025
+  },
+  {
+   "w": "tu",
+   "t": 38.185
+  },
+  {
+   "w": "casa",
+   "t": 38.505
+  },
+  {
+   "w": "vibra",
+   "t": 39.162
+  },
+  {
+   "w": "tu",
+   "t": 39.542
+  },
+  {
+   "w": "telefono",
+   "t": 39.702
+  },
+  {
+   "w": "la",
+   "t": 40.802
+  },
+  {
+   "w": "camara",
+   "t": 40.962
+  },
+  {
+   "w": "de",
+   "t": 41.442
+  },
+  {
+   "w": "tu",
+   "t": 41.602
+  },
+  {
+   "w": "entrada",
+   "t": 41.842
+  },
+  {
+   "w": "muestra",
+   "t": 42.482
+  },
+  {
+   "w": "a",
+   "t": 43.042
+  },
+  {
+   "w": "alguien",
+   "t": 43.202
+  },
+  {
+   "w": "con",
+   "t": 43.762
+  },
+  {
+   "w": "tu",
+   "t": 44.082
+  },
+  {
+   "w": "uniforme",
+   "t": 44.402
+  },
+  {
+   "w": "escuchas",
+   "t": 45.579
+  },
+  {
+   "w": "tu",
+   "t": 46.239
+  },
+  {
+   "w": "propia",
+   "t": 46.319
+  },
+  {
+   "w": "voz",
+   "t": 46.799
+  },
+  {
+   "w": "y",
+   "t": 49.213
+  },
+  {
+   "w": "desde",
+   "t": 49.213
+  },
+  {
+   "w": "dentro",
+   "t": 49.683
+  },
+  {
+   "w": "alguien",
+   "t": 50.563
+  },
+  {
+   "w": "abre",
+   "t": 51.043
+  }
+ ],
+ "subs": [
+  [
+   0,
+   3.08,
+   [
+    "El lunes, este",
+    "hotel tenía seis"
+   ]
+  ],
+  [
+   3.08,
+   4.28,
+   [
+    "puertas."
+   ]
+  ],
+  [
+   4.349,
+   6.679,
+   [
+    "Hoy tiene diez."
+   ]
+  ],
+  [
+   6.866,
+   11.416,
+   [
+    "Y de la última",
+    "vienen tres golpes."
+   ]
+  ],
+  [
+   11.681,
+   15.231,
+   [
+    "En recepción",
+    "hay tres reglas."
+   ]
+  ],
+  [
+   16.179,
+   18.029,
+   [
+    "Cuenta las",
+    "puertas al llegar."
+   ]
+  ],
+  [
+   18.996,
+   22.206,
+   [
+    "De madrugada, no",
+    "abras ninguna."
+   ]
+  ],
+  [
+   23.205,
+   27.045,
+   [
+    "Si reconoces una",
+    "voz, respóndele sin"
+   ]
+  ],
+  [
+   27.045,
+   27.735,
+   [
+    "abrir."
+   ]
+  ],
+  [
+   27.765,
+   30.585,
+   [
+    "Detrás de la",
+    "última, una voz"
+   ]
+  ],
+  [
+   30.585,
+   31.515,
+   [
+    "conocida."
+   ]
+  ],
+  [
+   31.78,
+   33.252,
+   [
+    "«¿Ya llegaste?»"
+   ]
+  ],
+  [
+   33.342,
+   34.515,
+   [
+    "Respondes:"
+   ]
+  ],
+  [
+   34.515,
+   35.285,
+   [
+    "Ya llegué."
+   ]
+  ],
+  [
+   37.345,
+   38.915,
+   [
+    "El número",
+    "de tu casa."
+   ]
+  ],
+  [
+   39.102,
+   40.402,
+   [
+    "Vibra tu teléfono."
+   ]
+  ],
+  [
+   40.432,
+   42.572,
+   [
+    "La cámara de tu",
+    "entrada muestra"
+   ]
+  ],
+  [
+   42.572,
+   45.332,
+   [
+    "a alguien con",
+    "tu uniforme."
+   ]
+  ],
+  [
+   45.519,
+   47.249,
+   [
+    "Escuchas tu",
+    "propia voz."
+   ]
+  ],
+  [
+   47.591,
+   49.063,
+   [
+    "«Ya llegué.»"
+   ]
+  ],
+  [
+   49.153,
+   51.763,
+   [
+    "Y desde dentro,",
+    "alguien abre."
+   ]
+  ],
+  [
+   52.262,
+   54.045,
+   [
+    "[clic de bolígrafo]"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Mi bebé estaba dormido...", "plano": 1, "pausa": 0.3 },
+    { "texto": "pero su monitor empezó a hablar", "pausa": 0.3 },
+    { "texto": "con la voz de mi esposa.", "plano": 2, "pausa": 1.0 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Ven a buscarme.", "plano": 3, "pausa": 1.2 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Entré en la habitación.", "plano": 4, "pausa": 0.6 },
+    { "texto": "Mi hijo comenzó a llorar.", "plano": 5, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Lo cogí para calmarlo.", "plano": 6, "pausa": 0.6 },
+    { "texto": "Entonces dejó de llorar.", "plano": 7, "pausa": 1.1 }
+   ]
+  },
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Y volvió a cantar con la voz de mi mujer.", "plano": 8, "pausa": 1.1, "subtitulo": ["Y volvió a cantar", "con la voz de mi mujer."] }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Retrocedí. Miré el monitor... <short pause>", "plano": 9, "pausa": 1.0 },
+    { "texto": "Mi hijo seguía en la cuna.", "plano": 10, "pausa": 1.5 }
+   ]
+  },
+  {
+   "estilo": "quiet, neutral, understated",
+   "tramos": [
+    { "texto": "Amor, ven un momento.", "plano": 11, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Intenté gritar. <short pause>", "plano": 12, "pausa": 1.1 },
+    { "texto": "Me había robado la voz.", "plano": 13, "pausa": 1.0 }
+   ]
+  },
+  {
+   "estilo": "quiet, neutral, understated",
+   "tramos": [
+    { "texto": "¿Qué pasa, cariño?", "plano": 14, "pausa": 0.7 },
+    { "texto": "Nada. ¿Puedes coger al bebé?", "plano": 15, "pausa": 1.3 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Entonces entendí", "plano": 16 },
+    { "texto": "por qué había imitado primero su voz. <short pause>", "plano": 17, "pausa": 1.0, "subtitulo": ["por qué había imitado", "primero su voz."] },
+    { "texto": "Estaba aprendiendo a ser nosotros.", "plano": 18, "pausa": 0.3 }
+   ]
+  }
+ ],
+ "extras": []
+}

@@ -1,0 +1,707 @@
+{
+ "huella": "000601b0611f84b1",
+ "fin": 43.958333333333336,
+ "pausas": 1,
+ "toma": "voz/toma-224dd859258feb04.wav",
+ "diferencias": 1,
+ "revisarDeOido": [
+  "Mi hijo seguía en la cuna."
+ ],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 3.7916666666666665
+  },
+  {
+   "n": 2,
+   "desde": 3.7916666666666665,
+   "hasta": 5.958333333333333
+  },
+  {
+   "n": 3,
+   "desde": 5.958333333333333,
+   "hasta": 8.208333333333334
+  },
+  {
+   "n": 4,
+   "desde": 8.208333333333334,
+   "hasta": 9.916666666666666
+  },
+  {
+   "n": 5,
+   "desde": 9.916666666666666,
+   "hasta": 11.958333333333334
+  },
+  {
+   "n": 6,
+   "desde": 11.958333333333334,
+   "hasta": 13.666666666666666
+  },
+  {
+   "n": 7,
+   "desde": 13.666666666666666,
+   "hasta": 15.791666666666666
+  },
+  {
+   "n": 8,
+   "desde": 15.791666666666666,
+   "hasta": 19.416666666666668
+  },
+  {
+   "n": 9,
+   "desde": 19.416666666666668,
+   "hasta": 23.125
+  },
+  {
+   "n": 10,
+   "desde": 23.125,
+   "hasta": 25.708333333333332
+  },
+  {
+   "n": 11,
+   "desde": 25.708333333333332,
+   "hasta": 28.166666666666668
+  },
+  {
+   "n": 12,
+   "desde": 28.166666666666668,
+   "hasta": 30.375
+  },
+  {
+   "n": 13,
+   "desde": 30.375,
+   "hasta": 32.666666666666664
+  },
+  {
+   "n": 14,
+   "desde": 32.666666666666664,
+   "hasta": 34.166666666666664
+  },
+  {
+   "n": 15,
+   "desde": 34.166666666666664,
+   "hasta": 36.958333333333336
+  },
+  {
+   "n": 16,
+   "desde": 36.958333333333336,
+   "hasta": 38.125
+  },
+  {
+   "n": 17,
+   "desde": 38.125,
+   "hasta": 41.25
+  },
+  {
+   "n": 18,
+   "desde": 41.25,
+   "hasta": 43.958333333333336
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Mi bebé estaba dormido...",
+   "desde": 0,
+   "hasta": 1.64
+  },
+  {
+   "texto": "pero su monitor empezó a hablar",
+   "desde": 1.94,
+   "hasta": 3.65
+  },
+  {
+   "texto": "con la voz de mi esposa.",
+   "desde": 3.95,
+   "hasta": 5.12
+  },
+  {
+   "texto": "Ven a buscarme.",
+   "desde": 6.12,
+   "hasta": 7.14
+  },
+  {
+   "texto": "Entré en la habitación.",
+   "desde": 8.34,
+   "hasta": 9.46
+  },
+  {
+   "texto": "Mi hijo comenzó a llorar.",
+   "desde": 10.06,
+   "hasta": 11.21
+  },
+  {
+   "texto": "Lo cogí para calmarlo.",
+   "desde": 12.11,
+   "hasta": 13.23
+  },
+  {
+   "texto": "Entonces dejó de llorar.",
+   "desde": 13.83,
+   "hasta": 14.85
+  },
+  {
+   "texto": "Y volvió a cantar con la voz de mi mujer.",
+   "desde": 15.95,
+   "hasta": 18.45
+  },
+  {
+   "texto": "Retrocedí. Miré el monitor...",
+   "desde": 19.55,
+   "hasta": 22.26
+  },
+  {
+   "texto": "Mi hijo seguía en la cuna.",
+   "desde": 23.26,
+   "hasta": 24.37
+  },
+  {
+   "texto": "Amor, ven un momento.",
+   "desde": 25.87,
+   "hasta": 27.5
+  },
+  {
+   "texto": "Intenté gritar.",
+   "desde": 28.3,
+   "hasta": 29.44
+  },
+  {
+   "texto": "Me había robado la voz.",
+   "desde": 30.54,
+   "hasta": 31.82
+  },
+  {
+   "texto": "¿Qué pasa, cariño?",
+   "desde": 32.82,
+   "hasta": 33.61
+  },
+  {
+   "texto": "Nada. ¿Puedes coger al bebé?",
+   "desde": 34.31,
+   "hasta": 35.82
+  },
+  {
+   "texto": "Entonces entendí",
+   "desde": 37.12,
+   "hasta": 38.08
+  },
+  {
+   "texto": "por qué había imitado primero su voz.",
+   "desde": 38.15,
+   "hasta": 40.42
+  },
+  {
+   "texto": "Estaba aprendiendo a ser nosotros.",
+   "desde": 41.42,
+   "hasta": 43.65
+  }
+ ],
+ "palabras": [
+  {
+   "w": "mi",
+   "t": 0
+  },
+  {
+   "w": "bebe",
+   "t": 0.24
+  },
+  {
+   "w": "estaba",
+   "t": 0.8
+  },
+  {
+   "w": "dormido",
+   "t": 1.12
+  },
+  {
+   "w": "pero",
+   "t": 1.94
+  },
+  {
+   "w": "su",
+   "t": 1.99
+  },
+  {
+   "w": "monitor",
+   "t": 2.31
+  },
+  {
+   "w": "empezo",
+   "t": 2.79
+  },
+  {
+   "w": "a",
+   "t": 3.27
+  },
+  {
+   "w": "hablar",
+   "t": 3.43
+  },
+  {
+   "w": "con",
+   "t": 3.95
+  },
+  {
+   "w": "la",
+   "t": 3.96
+  },
+  {
+   "w": "voz",
+   "t": 4.12
+  },
+  {
+   "w": "de",
+   "t": 4.44
+  },
+  {
+   "w": "mi",
+   "t": 4.52
+  },
+  {
+   "w": "esposa",
+   "t": 4.68
+  },
+  {
+   "w": "ven",
+   "t": 6.12
+  },
+  {
+   "w": "a",
+   "t": 6.36
+  },
+  {
+   "w": "buscarme",
+   "t": 6.52
+  },
+  {
+   "w": "entre",
+   "t": 8.34
+  },
+  {
+   "w": "en",
+   "t": 8.69
+  },
+  {
+   "w": "la",
+   "t": 8.77
+  },
+  {
+   "w": "habitacion",
+   "t": 8.93
+  },
+  {
+   "w": "mi",
+   "t": 10.06
+  },
+  {
+   "w": "hijo",
+   "t": 10.13
+  },
+  {
+   "w": "comenzo",
+   "t": 10.45
+  },
+  {
+   "w": "a",
+   "t": 10.85
+  },
+  {
+   "w": "llorar",
+   "t": 10.93
+  },
+  {
+   "w": "lo",
+   "t": 12.11
+  },
+  {
+   "w": "cogi",
+   "t": 12.14
+  },
+  {
+   "w": "para",
+   "t": 12.7
+  },
+  {
+   "w": "calmarlo",
+   "t": 12.86
+  },
+  {
+   "w": "entonces",
+   "t": 13.83
+  },
+  {
+   "w": "dejo",
+   "t": 14.09
+  },
+  {
+   "w": "de",
+   "t": 14.49
+  },
+  {
+   "w": "llorar",
+   "t": 14.65
+  },
+  {
+   "w": "y",
+   "t": 15.95
+  },
+  {
+   "w": "volvio",
+   "t": 15.96
+  },
+  {
+   "w": "a",
+   "t": 16.52
+  },
+  {
+   "w": "cantar",
+   "t": 16.6
+  },
+  {
+   "w": "con",
+   "t": 17.08
+  },
+  {
+   "w": "la",
+   "t": 17.24
+  },
+  {
+   "w": "voz",
+   "t": 17.4
+  },
+  {
+   "w": "de",
+   "t": 17.72
+  },
+  {
+   "w": "mi",
+   "t": 17.8
+  },
+  {
+   "w": "mujer",
+   "t": 18.04
+  },
+  {
+   "w": "retrocedi",
+   "t": 19.55
+  },
+  {
+   "w": "mire",
+   "t": 21
+  },
+  {
+   "w": "el",
+   "t": 21.56
+  },
+  {
+   "w": "monitor",
+   "t": 21.72
+  },
+  {
+   "w": "mi",
+   "t": 23.26
+  },
+  {
+   "w": "hijo",
+   "t": 23.26
+  },
+  {
+   "w": "seguia",
+   "t": 23.48
+  },
+  {
+   "w": "en",
+   "t": 23.88
+  },
+  {
+   "w": "la",
+   "t": 23.96
+  },
+  {
+   "w": "cuna",
+   "t": 24.12
+  },
+  {
+   "w": "amor",
+   "t": 25.87
+  },
+  {
+   "w": "ven",
+   "t": 26.62
+  },
+  {
+   "w": "un",
+   "t": 27.1
+  },
+  {
+   "w": "momento",
+   "t": 27.26
+  },
+  {
+   "w": "intente",
+   "t": 28.3
+  },
+  {
+   "w": "gritar",
+   "t": 28.82
+  },
+  {
+   "w": "me",
+   "t": 30.54
+  },
+  {
+   "w": "habia",
+   "t": 30.77
+  },
+  {
+   "w": "robado",
+   "t": 31.01
+  },
+  {
+   "w": "la",
+   "t": 31.49
+  },
+  {
+   "w": "voz",
+   "t": 31.73
+  },
+  {
+   "w": "que",
+   "t": 32.82
+  },
+  {
+   "w": "pasa",
+   "t": 32.82
+  },
+  {
+   "w": "carino",
+   "t": 33.16
+  },
+  {
+   "w": "nada",
+   "t": 34.31
+  },
+  {
+   "w": "puedes",
+   "t": 34.75
+  },
+  {
+   "w": "coger",
+   "t": 35.23
+  },
+  {
+   "w": "al",
+   "t": 35.55
+  },
+  {
+   "w": "bebe",
+   "t": 35.71
+  },
+  {
+   "w": "entonces",
+   "t": 37.12
+  },
+  {
+   "w": "entendi",
+   "t": 37.56
+  },
+  {
+   "w": "por",
+   "t": 38.15
+  },
+  {
+   "w": "que",
+   "t": 38.15
+  },
+  {
+   "w": "habia",
+   "t": 38.28
+  },
+  {
+   "w": "imitado",
+   "t": 38.6
+  },
+  {
+   "w": "primero",
+   "t": 39.08
+  },
+  {
+   "w": "su",
+   "t": 39.48
+  },
+  {
+   "w": "voz",
+   "t": 39.8
+  },
+  {
+   "w": "estaba",
+   "t": 41.42
+  },
+  {
+   "w": "aprendiendo",
+   "t": 41.94
+  },
+  {
+   "w": "a",
+   "t": 42.58
+  },
+  {
+   "w": "ser",
+   "t": 42.82
+  },
+  {
+   "w": "nosotros",
+   "t": 43.06
+  }
+ ],
+ "subs": [
+  [
+   0,
+   1.88,
+   [
+    "Mi bebé estaba",
+    "dormido..."
+   ]
+  ],
+  [
+   1.88,
+   3.89,
+   [
+    "pero su monitor",
+    "empezó a hablar"
+   ]
+  ],
+  [
+   3.89,
+   5.42,
+   [
+    "con la voz",
+    "de mi esposa."
+   ]
+  ],
+  [
+   6.06,
+   7.44,
+   [
+    "Ven a buscarme."
+   ]
+  ],
+  [
+   8.28,
+   9.76,
+   [
+    "Entré en la",
+    "habitación."
+   ]
+  ],
+  [
+   10,
+   11.51,
+   [
+    "Mi hijo comenzó",
+    "a llorar."
+   ]
+  ],
+  [
+   12.05,
+   13.53,
+   [
+    "Lo cogí para",
+    "calmarlo."
+   ]
+  ],
+  [
+   13.77,
+   15.15,
+   [
+    "Entonces dejó",
+    "de llorar."
+   ]
+  ],
+  [
+   15.89,
+   18.75,
+   [
+    "Y volvió a cantar",
+    "con la voz de mi mujer."
+   ]
+  ],
+  [
+   19.49,
+   22.56,
+   [
+    "Retrocedí. Miré",
+    "el monitor..."
+   ]
+  ],
+  [
+   23.2,
+   24.67,
+   [
+    "Mi hijo seguía",
+    "en la cuna."
+   ]
+  ],
+  [
+   25.81,
+   27.8,
+   [
+    "Amor, ven",
+    "un momento."
+   ]
+  ],
+  [
+   28.24,
+   29.74,
+   [
+    "Intenté gritar."
+   ]
+  ],
+  [
+   30.48,
+   32.12,
+   [
+    "Me había",
+    "robado la voz."
+   ]
+  ],
+  [
+   32.76,
+   33.91,
+   [
+    "¿Qué pasa, cariño?"
+   ]
+  ],
+  [
+   34.25,
+   36.12,
+   [
+    "Nada. ¿Puedes",
+    "coger al bebé?"
+   ]
+  ],
+  [
+   37.06,
+   38.09,
+   [
+    "Entonces entendí"
+   ]
+  ],
+  [
+   38.09,
+   40.72,
+   [
+    "por qué había imitado",
+    "primero su voz."
+   ]
+  ],
+  [
+   41.36,
+   43.95,
+   [
+    "Estaba aprendiendo",
+    "a ser nosotros."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 43.96,
+    "lufs": -14.1,
+    "pico": -1.4,
+    "MB": 43.9
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 43.958333333333336,
+    "planos": 18,
+    "planoMedio": 2.44,
+    "cuadros": 1055,
+    "cuadrosEsperados": 1055,
+    "lufs": -14.1,
+    "pico": -1.5,
+    "destellosPorSegundo": 1,
+    "destellosEn": 27.9,
+    "saltoBucle": 0.0083,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 7,
+    "revisarDeOido": [
+      "Mi hijo seguía en la cuna."
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 1, 8, 9",
+      "Escuchar estas frases, la transcripción no coincide del todo: «Mi hijo seguía en la cuna.»"
+    ]
+  }
+}

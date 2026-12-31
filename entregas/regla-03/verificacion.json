@@ -1,0 +1,42 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 52.25,
+    "lufs": -14.3,
+    "pico": -1.4,
+    "MB": 44.2
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 52.25,
+    "planos": 19,
+    "planoMedio": 2.75,
+    "cuadros": 1254,
+    "cuadrosEsperados": 1254,
+    "lufs": -14.2,
+    "pico": -1.5,
+    "destellosPorSegundo": 1,
+    "destellosEn": 41,
+    "saltoBucle": 0.0069,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 12,
+    "revisarDeOido": [
+      "Diez segundos después, cae la tuya."
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 8, 9, 18, 19",
+      "Escuchar estas frases, la transcripción no coincide del todo: «Diez segundos después, cae la tuya.»"
+    ]
+  }
+}

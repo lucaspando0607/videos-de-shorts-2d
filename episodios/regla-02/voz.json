@@ -1,0 +1,76 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "El lunes, este hotel tenía seis puertas.", "plano": 1, "pausa": 0.55 },
+    { "texto": "Hoy tiene diez.", "plano": 2, "pausa": 0.7 },
+    { "texto": "Y de la última vienen tres golpes.", "plano": 3, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "En recepción hay tres reglas.", "plano": 4, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Uno.", "plano": 5, "pausa": 0.5, "subtitulo": false },
+    { "texto": "Cuenta las puertas al llegar.", "pausa": 0.7 },
+    { "texto": "Dos.", "plano": 6, "pausa": 0.5, "subtitulo": false },
+    { "texto": "De madrugada, no abras ninguna.", "pausa": 0.7 },
+    { "texto": "Tres.", "plano": 7, "pausa": 0.4, "subtitulo": false },
+    { "texto": "Si reconoces una voz, respóndele sin abrir.", "pausa": 0.5 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Detrás de la última, una voz conocida. <short pause>", "plano": 8, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2, "plano": 9, "subtitulo": [ "«¿Ya llegaste?»" ] },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Respondes:", "plano": 10, "pausa": 0.35 },
+    { "texto": "Ya llegué.", "pausa": 0.7 }
+   ]
+  },
+  { "silencio": 2.4, "plano": 11 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "El número de tu casa. <short pause>", "plano": 12, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "quiet, neutral, understated",
+   "tramos": [
+    { "texto": "Vibra tu teléfono.", "plano": 13, "pausa": 0.5 },
+    { "texto": "La cámara de tu entrada muestra", "plano": 14 },
+    { "texto": "a alguien con tu uniforme.", "plano": 15, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Escuchas tu propia voz. <short pause>", "plano": 16, "pausa": 0.9 }
+   ]
+  },
+  { "silencio": 2, "plano": 17, "subtitulo": [ "«Ya llegué.»" ] },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Y desde dentro, alguien abre.", "plano": 18, "pausa": 1.1 }
+   ]
+  },
+  { "silencio": 2.4, "plano": 19, "subtitulo": [ "[clic de bolígrafo]" ] }
+ ],
+ "extras": [
+  { "id": "voz-conocida", "voz": "kore", "texto": "¿Ya llegaste?", "estilo": "warm, familiar, gentle, completely human" }
+ ]
+}

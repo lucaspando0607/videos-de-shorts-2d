@@ -1,0 +1,51 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 45.92,
+    "lufs": -14.2,
+    "pico": -1.4,
+    "MB": 53.7
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 45.916666666666664,
+    "planos": 18,
+    "planoMedio": 2.55,
+    "cuadros": 1102,
+    "cuadrosEsperados": 1102,
+    "lufs": -14.1,
+    "pico": -1.5,
+    "destellosPorSegundo": 1,
+    "destellosEn": 43.5,
+    "saltoBucle": 0.0053,
+    "tramosQuietos": [
+      {
+        "desde": 15.5,
+        "hasta": 16.2
+      },
+      {
+        "desde": 16.5,
+        "hasta": 18.9
+      }
+    ],
+    "vozMinimaSobreFondo": 18,
+    "revisarDeOido": [
+      "A la mañana siguiente, estaba más cerca."
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 1, 2, 6",
+      "Escuchar estas frases, la transcripción no coincide del todo: «A la mañana siguiente, estaba más cerca.»"
+    ]
+  }
+}

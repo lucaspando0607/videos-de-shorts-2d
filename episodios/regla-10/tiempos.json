@@ -1,0 +1,756 @@
+{
+ "huella": "1dfc797a9ec2374a",
+ "fin": 67.29166666666667,
+ "pausas": 0.94,
+ "toma": "voz/toma-a5dc70923ad9f4bb.wav",
+ "diferencias": 0,
+ "revisarDeOido": [],
+ "planos": [
+  {
+   "n": 1,
+   "desde": 0,
+   "hasta": 4.625
+  },
+  {
+   "n": 2,
+   "desde": 4.625,
+   "hasta": 8.041666666666666
+  },
+  {
+   "n": 3,
+   "desde": 8.041666666666666,
+   "hasta": 11.625
+  },
+  {
+   "n": 4,
+   "desde": 11.625,
+   "hasta": 15.041666666666666
+  },
+  {
+   "n": 5,
+   "desde": 15.041666666666666,
+   "hasta": 17.458333333333332
+  },
+  {
+   "n": 6,
+   "desde": 17.458333333333332,
+   "hasta": 19.333333333333332
+  },
+  {
+   "n": 7,
+   "desde": 19.333333333333332,
+   "hasta": 21.208333333333332
+  },
+  {
+   "n": 8,
+   "desde": 21.208333333333332,
+   "hasta": 23.375
+  },
+  {
+   "n": 9,
+   "desde": 23.375,
+   "hasta": 25.875
+  },
+  {
+   "n": 10,
+   "desde": 25.875,
+   "hasta": 28.208333333333332
+  },
+  {
+   "n": 11,
+   "desde": 28.208333333333332,
+   "hasta": 30.375
+  },
+  {
+   "n": 12,
+   "desde": 30.375,
+   "hasta": 35
+  },
+  {
+   "n": 13,
+   "desde": 35,
+   "hasta": 37.041666666666664
+  },
+  {
+   "n": 14,
+   "desde": 37.041666666666664,
+   "hasta": 38.916666666666664
+  },
+  {
+   "n": 15,
+   "desde": 38.916666666666664,
+   "hasta": 42.625
+  },
+  {
+   "n": 16,
+   "desde": 42.625,
+   "hasta": 44.666666666666664
+  },
+  {
+   "n": 17,
+   "desde": 44.666666666666664,
+   "hasta": 47.458333333333336
+  },
+  {
+   "n": 18,
+   "desde": 47.458333333333336,
+   "hasta": 49.333333333333336
+  },
+  {
+   "n": 19,
+   "desde": 49.333333333333336,
+   "hasta": 51.208333333333336
+  },
+  {
+   "n": 20,
+   "desde": 51.208333333333336,
+   "hasta": 53.083333333333336
+  },
+  {
+   "n": 21,
+   "desde": 53.083333333333336,
+   "hasta": 56.166666666666664
+  },
+  {
+   "n": 22,
+   "desde": 56.166666666666664,
+   "hasta": 58.25
+  },
+  {
+   "n": 23,
+   "desde": 58.25,
+   "hasta": 60.625
+  },
+  {
+   "n": 24,
+   "desde": 60.625,
+   "hasta": 62.416666666666664
+  },
+  {
+   "n": 25,
+   "desde": 62.416666666666664,
+   "hasta": 64.91666666666667
+  },
+  {
+   "n": 26,
+   "desde": 64.91666666666667,
+   "hasta": 67.29166666666667
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Esta mañana mi madre tenía otra cara.",
+   "desde": 0,
+   "hasta": 4.17
+  },
+  {
+   "texto": "Pero sabía cosas que solo ella podía saber.",
+   "desde": 4.781,
+   "hasta": 7.831
+  },
+  {
+   "texto": "Mi padre también tenía otro rostro.",
+   "desde": 8.207,
+   "hasta": 11.207
+  },
+  {
+   "texto": "Los dos actuaban como si nada hubiera pasado.",
+   "desde": 11.771,
+   "hasta": 14.901
+  },
+  {
+   "texto": "Observa sus ojos.",
+   "desde": 21.199,
+   "hasta": 22.489
+  },
+  {
+   "texto": "Busqué nuestra fotografía familiar.",
+   "desde": 28.223,
+   "hasta": 30.253
+  },
+  {
+   "texto": "Sus rostros eran los que recordaba.",
+   "desde": 30.535,
+   "hasta": 32.505
+  },
+  {
+   "texto": "Pero faltaba alguien.",
+   "desde": 32.599,
+   "hasta": 34.509
+  },
+  {
+   "texto": "Yo.",
+   "desde": 35.167,
+   "hasta": 35.587
+  },
+  {
+   "texto": "Corrí a mi habitación.",
+   "desde": 37.185,
+   "hasta": 38.265
+  },
+  {
+   "texto": "Bajo la cama encontré una cámara que jamás había visto.",
+   "desde": 39.064,
+   "hasta": 42.484
+  },
+  {
+   "texto": "Pero al mirar por la ventana,",
+   "desde": 51.226,
+   "hasta": 52.956
+  },
+  {
+   "texto": "vi a mis verdaderos padres en el jardín.",
+   "desde": 53.226,
+   "hasta": 55.556
+  },
+  {
+   "texto": "Me pedían que bajara.",
+   "desde": 56.308,
+   "hasta": 57.518
+  },
+  {
+   "texto": "La última vez que elegiste,",
+   "desde": 58.411,
+   "hasta": 60.081
+  },
+  {
+   "texto": "alguien murió.",
+   "desde": 60.781,
+   "hasta": 61.641
+  }
+ ],
+ "palabras": [
+  {
+   "w": "esta",
+   "t": 0
+  },
+  {
+   "w": "manana",
+   "t": 0.48
+  },
+  {
+   "w": "mi",
+   "t": 1.28
+  },
+  {
+   "w": "madre",
+   "t": 1.6
+  },
+  {
+   "w": "tenia",
+   "t": 2.08
+  },
+  {
+   "w": "otra",
+   "t": 2.64
+  },
+  {
+   "w": "cara",
+   "t": 3.2
+  },
+  {
+   "w": "pero",
+   "t": 4.781
+  },
+  {
+   "w": "sabia",
+   "t": 4.871
+  },
+  {
+   "w": "cosas",
+   "t": 5.431
+  },
+  {
+   "w": "que",
+   "t": 5.831
+  },
+  {
+   "w": "solo",
+   "t": 6.071
+  },
+  {
+   "w": "ella",
+   "t": 6.391
+  },
+  {
+   "w": "podia",
+   "t": 6.871
+  },
+  {
+   "w": "saber",
+   "t": 7.351
+  },
+  {
+   "w": "mi",
+   "t": 8.557
+  },
+  {
+   "w": "padre",
+   "t": 8.877
+  },
+  {
+   "w": "tambien",
+   "t": 9.437
+  },
+  {
+   "w": "tenia",
+   "t": 9.837
+  },
+  {
+   "w": "otro",
+   "t": 10.397
+  },
+  {
+   "w": "rostro",
+   "t": 10.717
+  },
+  {
+   "w": "los",
+   "t": 11.831
+  },
+  {
+   "w": "dos",
+   "t": 12.071
+  },
+  {
+   "w": "actuaban",
+   "t": 12.391
+  },
+  {
+   "w": "como",
+   "t": 13.111
+  },
+  {
+   "w": "si",
+   "t": 13.351
+  },
+  {
+   "w": "nada",
+   "t": 13.591
+  },
+  {
+   "w": "hubiera",
+   "t": 13.911
+  },
+  {
+   "w": "pasado",
+   "t": 14.551
+  },
+  {
+   "w": "observa",
+   "t": 21.199
+  },
+  {
+   "w": "sus",
+   "t": 21.849
+  },
+  {
+   "w": "ojos",
+   "t": 22.089
+  },
+  {
+   "w": "busque",
+   "t": 28.223
+  },
+  {
+   "w": "nuestra",
+   "t": 28.493
+  },
+  {
+   "w": "fotografia",
+   "t": 28.813
+  },
+  {
+   "w": "familiar",
+   "t": 29.453
+  },
+  {
+   "w": "sus",
+   "t": 30.535
+  },
+  {
+   "w": "rostros",
+   "t": 30.765
+  },
+  {
+   "w": "eran",
+   "t": 31.325
+  },
+  {
+   "w": "los",
+   "t": 31.645
+  },
+  {
+   "w": "que",
+   "t": 31.805
+  },
+  {
+   "w": "recordaba",
+   "t": 31.965
+  },
+  {
+   "w": "pero",
+   "t": 32.599
+  },
+  {
+   "w": "faltaba",
+   "t": 32.789
+  },
+  {
+   "w": "alguien",
+   "t": 33.989
+  },
+  {
+   "w": "yo",
+   "t": 35.167
+  },
+  {
+   "w": "corri",
+   "t": 37.185
+  },
+  {
+   "w": "a",
+   "t": 37.545
+  },
+  {
+   "w": "mi",
+   "t": 37.625
+  },
+  {
+   "w": "habitacion",
+   "t": 37.785
+  },
+  {
+   "w": "bajo",
+   "t": 39.214
+  },
+  {
+   "w": "la",
+   "t": 39.774
+  },
+  {
+   "w": "cama",
+   "t": 39.854
+  },
+  {
+   "w": "encontre",
+   "t": 40.254
+  },
+  {
+   "w": "una",
+   "t": 40.734
+  },
+  {
+   "w": "camara",
+   "t": 40.894
+  },
+  {
+   "w": "que",
+   "t": 41.214
+  },
+  {
+   "w": "jamas",
+   "t": 41.454
+  },
+  {
+   "w": "habia",
+   "t": 41.854
+  },
+  {
+   "w": "visto",
+   "t": 42.174
+  },
+  {
+   "w": "pero",
+   "t": 51.226
+  },
+  {
+   "w": "al",
+   "t": 51.286
+  },
+  {
+   "w": "mirar",
+   "t": 51.446
+  },
+  {
+   "w": "por",
+   "t": 51.846
+  },
+  {
+   "w": "la",
+   "t": 52.006
+  },
+  {
+   "w": "ventana",
+   "t": 52.166
+  },
+  {
+   "w": "vi",
+   "t": 53.226
+  },
+  {
+   "w": "a",
+   "t": 53.446
+  },
+  {
+   "w": "mis",
+   "t": 53.606
+  },
+  {
+   "w": "verdaderos",
+   "t": 53.766
+  },
+  {
+   "w": "padres",
+   "t": 54.406
+  },
+  {
+   "w": "en",
+   "t": 54.806
+  },
+  {
+   "w": "el",
+   "t": 54.966
+  },
+  {
+   "w": "jardin",
+   "t": 55.126
+  },
+  {
+   "w": "me",
+   "t": 56.308
+  },
+  {
+   "w": "pedian",
+   "t": 56.328
+  },
+  {
+   "w": "que",
+   "t": 56.888
+  },
+  {
+   "w": "bajara",
+   "t": 57.048
+  },
+  {
+   "w": "la",
+   "t": 58.411
+  },
+  {
+   "w": "ultima",
+   "t": 58.651
+  },
+  {
+   "w": "vez",
+   "t": 59.131
+  },
+  {
+   "w": "que",
+   "t": 59.291
+  },
+  {
+   "w": "elegiste",
+   "t": 59.451
+  },
+  {
+   "w": "alguien",
+   "t": 60.781
+  },
+  {
+   "w": "murio",
+   "t": 61.091
+  }
+ ],
+ "subs": [
+  [
+   0,
+   3.2,
+   [
+    "Esta mañana mi",
+    "madre tenía otra"
+   ]
+  ],
+  [
+   3.2,
+   4.47,
+   [
+    "cara."
+   ]
+  ],
+  [
+   4.721,
+   7.351,
+   [
+    "Pero sabía cosas",
+    "que solo ella podía"
+   ]
+  ],
+  [
+   7.351,
+   8.131,
+   [
+    "saber."
+   ]
+  ],
+  [
+   8.147,
+   11.507,
+   [
+    "Mi padre también",
+    "tenía otro rostro."
+   ]
+  ],
+  [
+   11.711,
+   13.911,
+   [
+    "Los dos actuaban",
+    "como si nada"
+   ]
+  ],
+  [
+   13.911,
+   15.201,
+   [
+    "hubiera pasado."
+   ]
+  ],
+  [
+   17.379,
+   19.169,
+   [
+    "¿Otra vez tuviste",
+    "pesadillas, cariño?"
+   ]
+  ],
+  [
+   19.259,
+   21.049,
+   [
+    "Ven, mírame."
+   ]
+  ],
+  [
+   21.139,
+   22.789,
+   [
+    "Observa sus ojos."
+   ]
+  ],
+  [
+   28.163,
+   30.475,
+   [
+    "Busqué nuestra",
+    "fotografía familiar."
+   ]
+  ],
+  [
+   30.475,
+   32.539,
+   [
+    "Sus rostros eran",
+    "los que recordaba."
+   ]
+  ],
+  [
+   32.539,
+   34.809,
+   [
+    "Pero faltaba",
+    "alguien."
+   ]
+  ],
+  [
+   35.107,
+   35.887,
+   [
+    "Yo."
+   ]
+  ],
+  [
+   37.125,
+   38.565,
+   [
+    "Corrí a mi",
+    "habitación."
+   ]
+  ],
+  [
+   39.004,
+   41.454,
+   [
+    "Bajo la cama encontré",
+    "una cámara que"
+   ]
+  ],
+  [
+   41.454,
+   42.784,
+   [
+    "jamás había visto."
+   ]
+  ],
+  [
+   44.586,
+   47.316,
+   [
+    "si estás viendo esto,",
+    "escapa por la ventana."
+   ]
+  ],
+  [
+   47.406,
+   49.196,
+   [
+    "No abras la puerta."
+   ]
+  ],
+  [
+   51.166,
+   53.166,
+   [
+    "Pero al mirar",
+    "por la ventana,"
+   ]
+  ],
+  [
+   53.166,
+   55.126,
+   [
+    "vi a mis verdaderos",
+    "padres en el"
+   ]
+  ],
+  [
+   55.126,
+   55.856,
+   [
+    "jardín."
+   ]
+  ],
+  [
+   56.248,
+   57.818,
+   [
+    "Me pedían",
+    "que bajara."
+   ]
+  ],
+  [
+   58.351,
+   60.381,
+   [
+    "La última vez",
+    "que elegiste,"
+   ]
+  ],
+  [
+   60.721,
+   61.941,
+   [
+    "alguien murió."
+   ]
+  ]
+ ]
+}

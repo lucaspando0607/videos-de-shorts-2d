@@ -1,0 +1,70 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Acabas de verte morir.", "plano": 1, "pausa": 0.6 },
+    { "texto": "Pero sigues vivo.", "plano": 2, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "En este cine, la película muestra el futuro.", "plano": 3, "pausa": 0.6 },
+    { "texto": "En pantalla cae una taza.", "plano": 4, "pausa": 0.5 },
+    { "texto": "Diez segundos después, cae la tuya.", "plano": 5, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "Hay tres reglas.", "plano": 6, "pausa": 0.6 },
+    { "texto": "Uno.", "plano": 7, "pausa": 0.5, "subtitulo": false },
+    { "texto": "No entres a la sala durante la función.", "pausa": 0.7 },
+    { "texto": "Dos.", "plano": 8, "pausa": 0.5, "subtitulo": false },
+    { "texto": "Si apareces en pantalla, pausa la película.", "pausa": 0.7 },
+    { "texto": "Tres.", "plano": 9, "pausa": 0.5, "subtitulo": false },
+    { "texto": "Al terminar, enciende las luces.", "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Ahora apareces tú. <short pause>", "plano": 10, "pausa": 0.7 },
+    { "texto": "Una sombra te alcanza.", "plano": 11, "pausa": 0.4 },
+    { "texto": "Caes.", "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Pulsas pausa.", "plano": 12, "pausa": 0.6 },
+    { "texto": "El reloj se detiene.", "plano": 13, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "No puedes moverte.", "plano": 14, "pausa": 0.6 },
+    { "texto": "Pero la película sigue. <short pause>", "plano": 15, "pausa": 0.7 },
+    { "texto": "La sombra gira hacia ti.", "plano": 16, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Sale de la pantalla. <short pause>", "plano": 17, "pausa": 1.1 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "No pausaste tu muerte.", "plano": 18, "pausa": 0.8 },
+    { "texto": "Pausaste... la realidad.", "pausa": 0.3 }
+   ]
+  },
+  { "silencio": 3.5, "plano": 19 }
+ ],
+ "extras": []
+}

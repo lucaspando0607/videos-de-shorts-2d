@@ -1,0 +1,72 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Mi auto detectó a alguien en el asiento trasero...", "plano": 1 },
+    { "texto": "diez minutos después de que lo enterrara.", "plano": 2, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Me repetí que era un fallo del sensor.", "plano": 3, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "No podía estar ahí.", "plano": 4, "pausa": 0.4 }
+   ]
+  },
+  { "silencio": 2, "plano": 5 },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Dejé de respirar. <short pause>", "plano": 6, "pausa": 0.7 },
+    { "texto": "Algo acababa de abrocharse el cinturón.", "pausa": 0.5 }
+   ]
+  },
+  { "silencio": 2, "plano": 7 },
+  {
+   "estilo": "quiet, neutral, understated",
+   "tramos": [
+    { "texto": "No mires atrás.", "plano": 8, "pausa": 0.5 },
+    { "texto": "Aunque te hable, no mires atrás.", "plano": 9, "pausa": 0.6 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, hushed, tense",
+   "tramos": [
+    { "texto": "Papá... <short pause>", "plano": 10, "pausa": 0.6, "subtitulo": ["Papá..."] },
+    { "texto": "¿Por qué me dejaste allí?", "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Era su voz.", "plano": 11, "pausa": 0.6 },
+    { "texto": "Pero mi hijo llevaba tres días muerto.", "plano": 12, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2, "plano": 13 },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Lo que estaba sentado detrás... <short pause>", "plano": 14, "pausa": 0.9 },
+    { "texto": "no era mi hijo.", "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "almost whispered, unnervingly calm",
+   "tramos": [
+    { "texto": "Gracias por mirarme.", "plano": 15, "pausa": 0.7 },
+    { "texto": "Ahora me toca conducir a mí.", "plano": 16, "pausa": 0.5 }
+   ]
+  },
+  { "silencio": 2, "plano": 17 },
+  { "silencio": 2, "plano": 18 }
+ ],
+ "extras": []
+}

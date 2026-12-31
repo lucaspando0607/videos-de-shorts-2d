@@ -1,0 +1,43 @@
+{
+  "final": {
+    "ok": {
+      "imagen": true,
+      "cuadros": true,
+      "sonido": true,
+      "pico": true
+    },
+    "duracion": 49.25,
+    "lufs": -14.2,
+    "pico": -1.4,
+    "MB": 121.9
+  },
+  "revision": {
+    "ok": {
+      "duracion": true,
+      "cuadros": true,
+      "sonido": true,
+      "voz": true,
+      "destellos": true
+    },
+    "duracion": 49.25,
+    "planos": 18,
+    "planoMedio": 2.74,
+    "cuadros": 1182,
+    "cuadrosEsperados": 1182,
+    "lufs": -14.2,
+    "pico": -1.5,
+    "destellosPorSegundo": 1.5,
+    "destellosEn": 26.3,
+    "saltoBucle": 0.0173,
+    "tramosQuietos": [],
+    "vozMinimaSobreFondo": 10,
+    "revisarDeOido": [
+      "Intentas cerrar los ojos.",
+      "Estaba enseñándote a ser su reflejo."
+    ],
+    "avisos": [
+      "Planos de más de 3,6 s: 6, 15, 16",
+      "Escuchar estas frases, la transcripción no coincide del todo: «Intentas cerrar los ojos.», «Estaba enseñándote a ser su reflejo.»"
+    ]
+  }
+}

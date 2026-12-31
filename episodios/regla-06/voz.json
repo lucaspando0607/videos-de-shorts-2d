@@ -1,0 +1,87 @@
+{
+ "voz": "algenib",
+ "bloques": [
+  {
+   "estilo": "low, intimate, ominous, restrained",
+   "tramos": [
+    { "texto": "Posaron seis. Hay siete.", "plano": 1, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Tú sacaste la foto.", "plano": 2, "pausa": 0.45 },
+    { "texto": "Esa puerta estaba vacía.", "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, flat, matter-of-fact",
+   "tramos": [
+    { "texto": "A la mañana siguiente, estaba más cerca.", "plano": 3, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Nadie más había cambiado de sitio.", "plano": 4, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Así que decidiste esconderla.", "plano": 5, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Esa noche, escuchaste una cámara. <short pause>", "plano": 6, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2.2, "plano": 7 },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "Abriste el cajón.", "plano": 8, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "Ya no estaba tu familia.", "plano": 9, "pausa": 0.6 },
+    { "texto": "Alguien había fotografiado tu habitación.", "plano": 10, "pausa": 0.8 }
+   ]
+  },
+  {
+   "estilo": "low, grave, brief",
+   "tramos": [
+    { "texto": "Miraste hacia la puerta.", "plano": 11, "pausa": 0.8 }
+   ]
+  },
+  { "silencio": 2.2, "plano": 12 },
+  {
+   "estilo": "low, quiet, conversational",
+   "tramos": [
+    { "texto": "La foto volvió a cambiar.", "plano": 13, "pausa": 0.7 }
+   ]
+  },
+  {
+   "estilo": "hushed, tense, uneasy",
+   "tramos": [
+    { "texto": "Reconociste tu pulsera.", "plano": 14, "pausa": 0.9 }
+   ]
+  },
+  {
+   "estilo": "low, grave, sinking realization",
+   "tramos": [
+    { "texto": "La habían tomado desde detrás de ti.", "plano": 15, "pausa": 1.1 }
+   ]
+  },
+  { "silencio": 2.5, "plano": 16 },
+  { "silencio": 2.5, "plano": 17, "subtitulo": [ "Ahora sonríe." ] },
+  { "silencio": 2.5, "plano": 18 }
+ ],
+ "extras": [
+  { "id": "entidad", "voz": "kore", "texto": "Ahora sonríe.", "estilo": "almost whispered, unnervingly calm, very close to the ear, no shouting" }
+ ]
+}
